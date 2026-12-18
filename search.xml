@@ -250,6 +250,44 @@
       </tags>
   </entry>
   <entry>
+    <title>EchoReview：从引用语境中&quot;听见&quot;学术社区的审稿声音 📝</title>
+    <url>/blogs/posts/a1f0c005/</url>
+    <content><![CDATA[<blockquote>
+<p>📌 <strong>论文信息</strong>：<a href="https://arxiv.org/abs/2602.00733">EchoReview: Learning Peer Review from the Echoes of Scientific Citations</a>，目前在投，我是第五作者。</p>
+</blockquote>
+<h2 id="🤔-同行评审数据的困境"><a href="#🤔-同行评审数据的困境" class="headerlink" title="🤔 同行评审数据的困境"></a>🤔 同行评审数据的困境</h2><p>训练”AI 审稿人”需要大量高质量的评审数据，但传统的同行评审数据存在两个明显的问题：</p>
+<ul>
+<li><strong>来源单一</strong>：大多来自少数公开评审的会议平台；</li>
+<li><strong>主观性强</strong>：一篇论文通常只有寥寥几位审稿人，评价难免带有个人偏好。</li>
+</ul>
+<p>那么，有没有一种**更客观、更”集体”**的评价信号呢？</p>
+<h2 id="💡-关键洞察：引用就是一种”隐式审稿”"><a href="#💡-关键洞察：引用就是一种”隐式审稿”" class="headerlink" title="💡 关键洞察：引用就是一种”隐式审稿”"></a>💡 关键洞察：引用就是一种”隐式审稿”</h2><p>当一篇论文被其他研究者引用时，引用它的那句话往往暗含着评价：</p>
+<blockquote>
+<p>“X 等人首次提出了……，但其方法在……场景下存在局限。”</p>
+</blockquote>
+<p>这句话里，既有对贡献的肯定，也有对不足的指出——这不就是一条”审稿意见”吗？而且，它来自论文发表之后、整个学术社区<strong>长期的、集体的</strong>判断。</p>
+<p><strong>EchoReview</strong> 正是基于这个洞察：提出一个<strong>引用语境（citation-context）驱动的评审数据合成框架</strong>，把学术社区的长期集体判断，转化为结构化的评审数据。</p>
+<h2 id="🛠️-我参与的工作"><a href="#🛠️-我参与的工作" class="headerlink" title="🛠️ 我参与的工作"></a>🛠️ 我参与的工作</h2><ul>
+<li>参与 <strong>EchoReview-16K</strong> 数据集的构建管线；</li>
+<li>参与基于引用上下文的学术评价数据构建；</li>
+<li>参与设计<strong>隐式信号增强策略</strong>，让从引用语境中提取出的评价信号更加完整、清晰。</li>
+</ul>
+<h2 id="💡-体会"><a href="#💡-体会" class="headerlink" title="💡 体会"></a>💡 体会</h2><p><strong>1. 好的数据来源，往往藏在”意想不到”的地方。</strong><br>引用语境原本只是论文写作中的一个常规环节，但换一个角度看，它就成了一座评审信号的”富矿”。<strong>换个视角看数据</strong>，是这个项目给我最大的启发。</p>
+<p><strong>2. “隐式”信号需要被小心地”翻译”。</strong><br>引用中的评价通常是含蓄的、片段化的。如何把它们准确地转化为结构化的评审观点，而不过度解读，是一个需要非常细心的过程。</p>
+<p><strong>3. AI for Research 是 AI for Science 的重要一环。</strong><br>让 AI 帮助理解、评价科研成果，本身就是在加速科学发现。这个项目让我第一次真正接触到”用 AI 服务科研”这个方向，也坚定了我后来选择 AI4Science 的想法。🔬</p>
+<hr>
+<p>欢迎交流 📧 <a href="mailto:&#x7a;&#x69;&#x79;&#122;&#104;&#x61;&#111;&#64;&#x69;&#114;&#x2e;&#104;&#x69;&#x74;&#x2e;&#x65;&#x64;&#x75;&#x2e;&#99;&#110;">&#x7a;&#x69;&#x79;&#122;&#104;&#x61;&#111;&#64;&#x69;&#114;&#x2e;&#104;&#x69;&#x74;&#x2e;&#x65;&#x64;&#x75;&#x2e;&#99;&#110;</a></p>
+]]></content>
+      <categories>
+        <category>科研项目</category>
+      </categories>
+      <tags>
+        <tag>同行评审</tag>
+        <tag>数据合成</tag>
+        <tag>AI4Research</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Andrew ng——机器学习通识及代价函数</title>
     <url>/blogs/posts/b2e49bf5/</url>
     <content><![CDATA[<h1 id="吴恩达机器学习1"><a href="#吴恩达机器学习1" class="headerlink" title="吴恩达机器学习1"></a>吴恩达机器学习1</h1><h2 id="1-1-什么是机器学习"><a href="#1-1-什么是机器学习" class="headerlink" title="1.1 什么是机器学习"></a>1.1 什么是机器学习</h2><p>​	1.Field of study that gives computers the ability to learn without being explicitly programmed. (Arthur Samuel)<br>​	2.A computer program is said to learn from experience E with respect to some task T and some performance measure P, if its performance on T, as measured by P, improves with experience E. (Tom Mitchell)<br>无论哪种定义，通俗地讲就是计算机通过经验学习进行性能优化</p>
@@ -316,243 +354,6 @@
       </tags>
   </entry>
   <entry>
-    <title>EchoReview：从引用语境中&quot;听见&quot;学术社区的审稿声音 📝</title>
-    <url>/blogs/posts/a1f0c005/</url>
-    <content><![CDATA[<blockquote>
-<p>📌 <strong>论文信息</strong>：<a href="https://arxiv.org/abs/2602.00733">EchoReview: Learning Peer Review from the Echoes of Scientific Citations</a>，目前在投，我是第五作者。</p>
-</blockquote>
-<h2 id="🤔-同行评审数据的困境"><a href="#🤔-同行评审数据的困境" class="headerlink" title="🤔 同行评审数据的困境"></a>🤔 同行评审数据的困境</h2><p>训练”AI 审稿人”需要大量高质量的评审数据，但传统的同行评审数据存在两个明显的问题：</p>
-<ul>
-<li><strong>来源单一</strong>：大多来自少数公开评审的会议平台；</li>
-<li><strong>主观性强</strong>：一篇论文通常只有寥寥几位审稿人，评价难免带有个人偏好。</li>
-</ul>
-<p>那么，有没有一种**更客观、更”集体”**的评价信号呢？</p>
-<h2 id="💡-关键洞察：引用就是一种”隐式审稿”"><a href="#💡-关键洞察：引用就是一种”隐式审稿”" class="headerlink" title="💡 关键洞察：引用就是一种”隐式审稿”"></a>💡 关键洞察：引用就是一种”隐式审稿”</h2><p>当一篇论文被其他研究者引用时，引用它的那句话往往暗含着评价：</p>
-<blockquote>
-<p>“X 等人首次提出了……，但其方法在……场景下存在局限。”</p>
-</blockquote>
-<p>这句话里，既有对贡献的肯定，也有对不足的指出——这不就是一条”审稿意见”吗？而且，它来自论文发表之后、整个学术社区<strong>长期的、集体的</strong>判断。</p>
-<p><strong>EchoReview</strong> 正是基于这个洞察：提出一个<strong>引用语境（citation-context）驱动的评审数据合成框架</strong>，把学术社区的长期集体判断，转化为结构化的评审数据。</p>
-<h2 id="🛠️-我参与的工作"><a href="#🛠️-我参与的工作" class="headerlink" title="🛠️ 我参与的工作"></a>🛠️ 我参与的工作</h2><ul>
-<li>参与 <strong>EchoReview-16K</strong> 数据集的构建管线；</li>
-<li>参与基于引用上下文的学术评价数据构建；</li>
-<li>参与设计<strong>隐式信号增强策略</strong>，让从引用语境中提取出的评价信号更加完整、清晰。</li>
-</ul>
-<h2 id="💡-体会"><a href="#💡-体会" class="headerlink" title="💡 体会"></a>💡 体会</h2><p><strong>1. 好的数据来源，往往藏在”意想不到”的地方。</strong><br>引用语境原本只是论文写作中的一个常规环节，但换一个角度看，它就成了一座评审信号的”富矿”。<strong>换个视角看数据</strong>，是这个项目给我最大的启发。</p>
-<p><strong>2. “隐式”信号需要被小心地”翻译”。</strong><br>引用中的评价通常是含蓄的、片段化的。如何把它们准确地转化为结构化的评审观点，而不过度解读，是一个需要非常细心的过程。</p>
-<p><strong>3. AI for Research 是 AI for Science 的重要一环。</strong><br>让 AI 帮助理解、评价科研成果，本身就是在加速科学发现。这个项目让我第一次真正接触到”用 AI 服务科研”这个方向，也坚定了我后来选择 AI4Science 的想法。🔬</p>
-<hr>
-<p>欢迎交流 📧 <a href="mailto:&#x7a;&#x69;&#x79;&#x7a;&#104;&#97;&#111;&#64;&#105;&#114;&#x2e;&#x68;&#105;&#x74;&#x2e;&#101;&#100;&#117;&#x2e;&#x63;&#x6e;">&#x7a;&#x69;&#x79;&#x7a;&#104;&#97;&#111;&#64;&#105;&#114;&#x2e;&#x68;&#105;&#x74;&#x2e;&#101;&#100;&#117;&#x2e;&#x63;&#x6e;</a></p>
-]]></content>
-      <categories>
-        <category>科研项目</category>
-      </categories>
-      <tags>
-        <tag>同行评审</tag>
-        <tag>数据合成</tag>
-        <tag>AI4Research</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>PSBench：为专业软件 GUI Agent 设计长程评测的思考 🖼️</title>
-    <url>/blogs/posts/a1f0c003/</url>
-    <content><![CDATA[<blockquote>
-<p>📌 <strong>论文信息</strong>：<a href="https://icml.cc/virtual/2026/poster/64381">PSBench: Editing Image via GUI Agents in Photoshop</a>，已被 <strong>ICML 2026</strong> 接收，我是第三作者。<br>这是我第一次深度参与一个 Benchmark 的构建，收获非常大，记录一下。</p>
-</blockquote>
-<h2 id="🤔-为什么需要-PSBench？"><a href="#🤔-为什么需要-PSBench？" class="headerlink" title="🤔 为什么需要 PSBench？"></a>🤔 为什么需要 PSBench？</h2><p>GUI Agent（能像人一样操作图形界面的智能体）是近几年非常火热的方向。但我们发现，现有的 GUI Agent 评测大多集中在<strong>短程、低复杂度</strong>的环境里：打开某个网页、点一个按钮、填一个表单……</p>
-<p>而真实世界中，大量有价值的工作发生在<strong>专业创作软件</strong>里——比如 Photoshop。在这类软件中完成一个任务，往往需要：</p>
-<ul>
-<li>🧭 <strong>长程规划</strong>：一个任务可能包含几十步操作；</li>
-<li>🎛️ <strong>复杂的界面状态</strong>：图层、蒙版、工具参数相互影响；</li>
-<li>🎯 <strong>难以评判的结果</strong>：做”对”了没有，往往不能简单地靠截图比对来判断。</li>
-</ul>
-<p>于是，我们构建了 <strong>PSBench——首个 Photoshop GUI Agent 专用的长程评测基准</strong>。</p>
-<h2 id="📦-PSBench-包含什么？"><a href="#📦-PSBench-包含什么？" class="headerlink" title="📦 PSBench 包含什么？"></a>📦 PSBench 包含什么？</h2><ul>
-<li><strong>600 条人工标注任务</strong>，覆盖 Photoshop 中多种典型的创作与编辑场景；</li>
-<li><strong>300+ 细粒度执行评估函数</strong>，用于自动化地检查 Agent 是否真的完成了任务；</li>
-<li>一套配套的<strong>自动化评测流水线</strong>与 <strong>NDEC 评测指标</strong>。</li>
-</ul>
-<h2 id="🛠️-我做了什么？"><a href="#🛠️-我做了什么？" class="headerlink" title="🛠️ 我做了什么？"></a>🛠️ 我做了什么？</h2><p>我主要负责”<strong>怎么评</strong>“这件事：</p>
-<ol>
-<li><strong>设计 300+ 细粒度评估函数</strong>：针对不同类型的任务，判断最终文件状态是否满足要求，而不是只看最后一张截图；</li>
-<li><strong>自动化评测流水线</strong>：让评测能够批量、可复现地运行；</li>
-<li><strong>参与 NDEC 指标设计</strong>：在”完全成功&#x2F;完全失败”的二元判断之外，更细致地刻画 Agent 在长程任务中的表现；</li>
-<li><strong>数据质控</strong>：负责 150+ 条标注数据的质量检查。</li>
-</ol>
-<h2 id="💡-几点体会"><a href="#💡-几点体会" class="headerlink" title="💡 几点体会"></a>💡 几点体会</h2><p><strong>1. 好的评测，本身就是一种研究贡献。</strong><br>以前我总觉得”做方法”才是研究的核心。参与 PSBench 之后我才意识到：**一个好的 Benchmark 定义了一个领域”往哪里走”**。你怎么评，决定了大家怎么优化。</p>
-<p><strong>2. 评估函数要”细”，但更要”对”。</strong><br>写评估函数时最容易犯的错误，是检查了一些<strong>容易检查</strong>但<strong>并不本质</strong>的东西。每写一个评估函数，我都会反复问自己：如果一个 Agent 通过了这个检查，它是真的完成了任务吗？</p>
-<p><strong>3. 数据质量没有捷径。</strong><br>150+ 条数据的质控工作看起来很”琐碎”，但它直接决定了 Benchmark 的可信度。这段经历让我对”数据”这件事始终保持敬畏。</p>
-<h2 id="🔭-和我现在方向的联系"><a href="#🔭-和我现在方向的联系" class="headerlink" title="🔭 和我现在方向的联系"></a>🔭 和我现在方向的联系</h2><p>PSBench 中”<strong>可执行、可验证的评估函数</strong>“这个思路，和我现在关注的<strong>强化学习环境构建</strong>一脉相承：一个好的 RL 环境，核心之一就是<strong>可靠的奖励信号</strong>——而这和”好的评估函数”本质上是同一个问题。🎮</p>
-<hr>
-<p>欢迎交流 📧 <a href="mailto:&#122;&#x69;&#121;&#x7a;&#104;&#x61;&#x6f;&#64;&#105;&#x72;&#x2e;&#x68;&#105;&#x74;&#46;&#101;&#100;&#117;&#x2e;&#99;&#x6e;">&#122;&#x69;&#121;&#x7a;&#104;&#x61;&#x6f;&#64;&#105;&#x72;&#x2e;&#x68;&#105;&#x74;&#46;&#101;&#100;&#117;&#x2e;&#99;&#x6e;</a></p>
-]]></content>
-      <categories>
-        <category>科研项目</category>
-      </categories>
-      <tags>
-        <tag>GUI Agent</tag>
-        <tag>Benchmark</tag>
-        <tag>评测</tag>
-        <tag>ICML</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>STM32 学习笔记：TIM 定时器</title>
-    <url>/blogs/posts/7a1c3e52/</url>
-    <content><![CDATA[<h1 id="TIM（Timer）定时器"><a href="#TIM（Timer）定时器" class="headerlink" title="TIM（Timer）定时器"></a>TIM（Timer）定时器</h1><p><img src="https://img-blog.csdnimg.cn/e6c242361263453ba8691f1292842f03.png" alt="在这里插入图片描述"></p>
-<p>为什么在72MHz计数时钟下可以实现最大59.65s的定时?<br>72M&#x2F;65536&#x2F;65536，得到的是中断频率，然后取倒数，就是59.65秒多，大家可以自己算一下。<br>详细解释：在定时器中,预分频器和计数器都是16位的,所以它们的最大值是65535,而不是65536。</p>
-<p>预分频器的最大值决定了计数时钟的频率,而计数器的最大值决定了定时器的最大计数周期。因此,如果预分频器和计数器的最大值都设置为65535,那么定时器的最大时间就是72MHz&#x2F;65536&#x2F;65536，得到的是中断频率，倒数就是中断时间。【最大值是65536，但计数是从0~65535】<br><img src="https://img-blog.csdnimg.cn/0c44cedb211b40ef85e0be30d0e321c0.png" alt="定时器类型"></p>
-<h2 id="1-1-基本定时器（TIM6和TIM7）"><a href="#1-1-基本定时器（TIM6和TIM7）" class="headerlink" title="1.1 基本定时器（TIM6和TIM7）"></a>1.1 基本定时器（TIM6和TIM7）</h2><p><img src="https://img-blog.csdnimg.cn/4d5def101ec94a80b471cbe15a858aaf.png" alt="基本定时器"></p>
-<h3 id="1-1-1-时基单元"><a href="#1-1-1-时基单元" class="headerlink" title="1.1_1_ 时基单元"></a>1.1_1_ 时基单元</h3><p><img src="https://img-blog.csdnimg.cn/d992b082b9cb400f94fc7760e84d1d68.png" alt="在这里插入图片描述"></p>
-<p>这个可编程定时器的主要部分是一个带有自动重装载的16位累加计数器,计数器的时钟通过一个预分频器得到。<br>软件可以读写计数器、自动重装载寄存器和预分频寄存器,即使计数器运行时也可以操作。时基单元包含：</p>
-<ul>
-<li><p>预分频寄存器(TIMx_PSC)</p>
-<p>预分频器</p>
-<p>预分频可以以系数介于1至65536之间的任意数值对计数器时钟分频,就是对输入的基淮频率提前进行一个分频的操作。它是通过一个16位寄存器(TIMx-PSC)的计数实现分频。因为TIMx-PSC控制寄存器具有缓冲,可以在运行过程中改变它的数值,新的预分频数值将在下一个更新事件时起作用。</p>
-<p><strong>假设这个寄存器写0，就是不分频，或者说是1分频，这时候输出频率&#x3D;输入频率&#x3D;72MHz；如果预分频器写1，那就是2分频，输出频率&#x3D;输入频率&#x2F;2&#x3D;36MHz,所以预分频器的值和实际的分频系数相差了1，即实际分频系数&#x3D;预分频器的值+1。</strong></p>
-</li>
-</ul>
-<p><img src="https://img-blog.csdnimg.cn/1ca319768b75449c88f39d92f7df8713.png" alt="在这里插入图片描述"></p>
-<p>注意：实际的设置计数器使能信号CNT_EN相对于CEN滞后一个时钟周期。</p>
-<ul>
-<li><p>计数器寄存器(TIMx_CNT)</p>
-<p>计数器由预分频输出CK_CNT驱动，设置TIMx_CR1寄存器中的计数器使能位(CEN)使能计数器计数。这个计数器可以对预分频后的计数时钟进行计数,计数时钟每来一个上升滑，计数器的值就加1,由于这个计数器也是16位的，所以里面的值可以从0一直加到65535，如果再加的话，计数器就会回到0重新开始。所以计数器的值在计时过程中会不断地自增运行，当自增运行到目标值时，产生中断，那就完成了定时的任务，所以现在还需要一个存储目标值的寄存器，那就是自动重装寄存器了。</p>
-</li>
-</ul>
-<p><strong>时序图讲解</strong></p>
-<p>自动重裝载寄存器(TIMx_ARR)<br>自动重装载寄存器是预加载的,每次读写自动重装载寄存器时,实际上是通过读写预加载寄存器实现。根据TIMx CR1寄存器中的自动重装载预加载使能位(ARPE),写入预加载寄存器的内容能够立即或在每次更新事件时,传送到它的影子寄存器。当TIMx CR1寄存器的UDIS位为’0’,则每当计数器达到溢出值时,硬件发出更新事件;软件也可以产生更新事件;关于更新事件的产生，随后会有详细的介绍。</p>
-]]></content>
-      <categories>
-        <category>学习笔记</category>
-      </categories>
-      <tags>
-        <tag>STM32</tag>
-        <tag>嵌入式</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Proactive Text-to-CAD：当 Agent 学会主动提问 📐</title>
-    <url>/blogs/posts/a1f0c004/</url>
-    <content><![CDATA[<blockquote>
-<p>📌 <strong>论文信息</strong>：Proactive Text-to-CAD，目前在投，我是第二作者。</p>
-</blockquote>
-<h2 id="🤔-一个很常见的痛点"><a href="#🤔-一个很常见的痛点" class="headerlink" title="🤔 一个很常见的痛点"></a>🤔 一个很常见的痛点</h2><p>想象一下，你对一个 CAD 生成模型说：”帮我画一个带孔的底座。”</p>
-<p>孔有多大？在哪个位置？底座是方的还是圆的？厚度多少？——<strong>这些信息你都没说</strong>，但模型必须”猜”一个出来。结果往往是：生成的模型和你脑子里想的完全不是一回事。</p>
-<p>这就是 Text-to-CAD 中一个非常典型的问题：<strong>用户描述模糊 → 生成模型对齐失败</strong>。</p>
-<h2 id="💡-我们的思路：让-Agent-“先问清楚，再动手”"><a href="#💡-我们的思路：让-Agent-“先问清楚，再动手”" class="headerlink" title="💡 我们的思路：让 Agent “先问清楚，再动手”"></a>💡 我们的思路：让 Agent “先问清楚，再动手”</h2><p>人类工程师遇到模糊需求时会怎么做？<strong>会追问</strong>。</p>
-<p>所以我们提出了 <strong>Proactive Text-to-CAD</strong>——一个<strong>主动提问</strong>的 Agent 框架：在生成之前，Agent 会识别出描述中缺失或模糊的关键信息，主动向用户提问澄清，最终生成<strong>精确的 CAD 指令</strong>。</p>
-<h2 id="🧩-“战略-战术-操作”三级协作"><a href="#🧩-“战略-战术-操作”三级协作" class="headerlink" title="🧩 “战略-战术-操作”三级协作"></a>🧩 “战略-战术-操作”三级协作</h2><p>为了让提问既”问得准”又”不啰嗦”，我参与设计了一个三级 Agent 协作机制：</p>
-<ul>
-<li>🧭 <strong>战略层</strong>：从全局判断当前需求还缺哪些关键信息、整体该往哪个方向澄清；</li>
-<li>🎯 <strong>战术层</strong>：决定下一步具体问什么问题、以什么顺序问；</li>
-<li>🔧 <strong>操作层</strong>：把澄清后的需求落实为具体、精确的 CAD 指令。</li>
-</ul>
-<h2 id="📦-Proactive-Text2CAD-数据集"><a href="#📦-Proactive-Text2CAD-数据集" class="headerlink" title="📦 Proactive-Text2CAD 数据集"></a>📦 Proactive-Text2CAD 数据集</h2><p>要训练和评估这样的 Agent，就需要”带澄清对话”的数据。我参与构建了 <strong>Proactive-Text2CAD 数据集</strong>：</p>
-<ul>
-<li>基于 Text2CAD 数据集，借助 DeepSeek-R1 生成多轮澄清对话；</li>
-<li>最终得到 <strong>4,590 条高质量对话</strong>、<strong>28,110 个问答对</strong>。</li>
-</ul>
-<h2 id="💡-体会"><a href="#💡-体会" class="headerlink" title="💡 体会"></a>💡 体会</h2><p><strong>1. “问对问题”本身就是一种能力。</strong><br>我们总是希望模型”更聪明地回答”，却很少思考如何让模型”更聪明地提问”。在需求本身不完整的场景下，<strong>主动提问比盲目生成更有价值</strong>。</p>
-<p><strong>2. 合成数据要”像人”。</strong><br>用大模型合成对话数据很方便，但很容易得到”机器味”十足的对话。如何让合成的澄清对话贴近真实用户的表达方式，是我们在数据构建中反复打磨的地方。</p>
-<p><strong>3. 分层设计让复杂问题变得可控。</strong><br>把”理解需求—规划提问—执行生成”拆成不同层级后，每一层的职责都很清晰，调试和改进也更有针对性。这个思路在很多复杂 Agent 系统中都适用。</p>
-<h2 id="🔭-延伸"><a href="#🔭-延伸" class="headerlink" title="🔭 延伸"></a>🔭 延伸</h2><p>在科学研究中，问题本身往往也是”模糊”的。一个好的科研助手 Agent，同样需要具备<strong>主动澄清、主动追问</strong>的能力——这也是我未来想继续探索的方向之一。</p>
-<hr>
-<p>欢迎交流 📧 <a href="mailto:&#x7a;&#x69;&#x79;&#x7a;&#x68;&#97;&#x6f;&#64;&#x69;&#x72;&#x2e;&#104;&#x69;&#x74;&#x2e;&#101;&#x64;&#x75;&#46;&#99;&#110;">&#x7a;&#x69;&#x79;&#x7a;&#x68;&#97;&#x6f;&#64;&#x69;&#x72;&#x2e;&#104;&#x69;&#x74;&#x2e;&#101;&#x64;&#x75;&#46;&#99;&#110;</a></p>
-]]></content>
-      <categories>
-        <category>科研项目</category>
-      </categories>
-      <tags>
-        <tag>Agent</tag>
-        <tag>Text-to-CAD</tag>
-        <tag>多智能体</tag>
-        <tag>数据集</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>从威海到 SCIR：我的科研之路与博士新起点 🌱</title>
-    <url>/blogs/posts/a1f0c001/</url>
-    <content><![CDATA[<blockquote>
-<p>写在前面：这是我博客的”置顶帖”，记录一下自己是怎么一步步走上科研这条路的，也算是给未来的自己留一份存档。🙂</p>
-</blockquote>
-<h2 id="🌊-起点：哈工大（威海）"><a href="#🌊-起点：哈工大（威海）" class="headerlink" title="🌊 起点：哈工大（威海）"></a>🌊 起点：哈工大（威海）</h2><p>2023 年秋天，我来到哈尔滨工业大学（威海），成为计算机科学与技术专业的一名本科生。刚入学的时候，我对”科研”两个字几乎没有概念，只知道自己喜欢解决问题、喜欢把想法变成能跑起来的东西。</p>
-<p>大一这一年，我更多是在打基础：数学建模、编程语言、各类竞赛……也是在这段时间，我第一次接触到了机器学习和大模型——这个博客里最早的几篇笔记（吴恩达机器学习、Datawhale 大模型夏令营打卡）就是那时留下的痕迹。</p>
-<h2 id="🔬-第一次真正”进组”"><a href="#🔬-第一次真正”进组”" class="headerlink" title="🔬 第一次真正”进组”"></a>🔬 第一次真正”进组”</h2><p>2024 年 12 月，我加入了隋典伯老师的 NLP 课题组，开始做 <strong>LLM Agent</strong> 方向的研究。这是我科研生涯真正的起点。</p>
-<p>在组里的两年里，我参与了四项研究工作，方向各不相同，但都围绕着同一个问题：<strong>大模型能不能在复杂的专业场景中，进行可靠的长程推理与决策？</strong></p>
-<ul>
-<li>📈 <strong>FinAlogy</strong>：让大模型像资深分析师一样，通过”以史为鉴”的类比推理分析 K 线形态（ACM MM 2026，共同一作）</li>
-<li>🖼️ <strong>PSBench</strong>：为 Photoshop 这类专业软件构建 GUI Agent 长程评测基准（ICML 2026）</li>
-<li>📐 <strong>Proactive Text-to-CAD</strong>：让 CAD 生成 Agent 学会在需求模糊时主动提问</li>
-<li>📝 <strong>EchoReview</strong>：从论文的引用语境中挖掘学术社区的”隐式审稿意见”</li>
-</ul>
-<p>每一个项目我都单独写了一篇复盘，欢迎翻阅 👉 <a href="/blogs/categories/%E7%A7%91%E7%A0%94%E9%A1%B9%E7%9B%AE/">科研项目分类</a>。</p>
-<h2 id="🏆-科研之外"><a href="#🏆-科研之外" class="headerlink" title="🏆 科研之外"></a>🏆 科研之外</h2><p>科研之外，我也很珍惜那些和团队一起”打仗”的经历：作为副队长带队参加挑战杯”人工智能+”专项赛，做了一个多模态中医辅助诊疗平台，最终拿到了<strong>国家级一等奖</strong>；担任书院学生会科创部部长，从 0 到 1 搭建了”星光”系列科创活动……这些经历让我明白，<strong>好的研究从来不是一个人的事</strong>。</p>
-<h2 id="🎓-新的起点：SCIR-×-上海-AI-Lab"><a href="#🎓-新的起点：SCIR-×-上海-AI-Lab" class="headerlink" title="🎓 新的起点：SCIR × 上海 AI Lab"></a>🎓 新的起点：SCIR × 上海 AI Lab</h2><p>现在，我即将以 <strong>2027 级博士研究生</strong>的身份，加入<strong>哈尔滨工业大学与上海人工智能实验室的联合培养项目</strong>，师从<strong>车万翔</strong>教授和<strong>桂韬</strong>研究员，并且已经提前进入了 <a href="https://hit-scir-la.github.io/">HIT-SCIR 语言智能体组</a>。</p>
-<p>接下来，我会主要关注三个方向：</p>
-<ol>
-<li>🔬 <strong>AI for Science</strong>：让大模型真正参与到科学发现中去</li>
-<li>🧠 <strong>科学推理</strong>：长程、可验证、可信赖的专业推理</li>
-<li>🎮 <strong>强化学习环境构建</strong>：为智能体搭建可交互、可验证的”训练场”</li>
-</ol>
-<p>为什么选择这些方向？我专门写了一篇文章聊这件事 👉 <a href="/blogs/posts/a1f0c008/">为什么我想做 AI4Science 与强化学习环境</a>。</p>
-<h2 id="💌-写在最后"><a href="#💌-写在最后" class="headerlink" title="💌 写在最后"></a>💌 写在最后</h2><p>这个博客会持续记录我的<strong>论文解读、项目复盘、学习笔记和科研感悟</strong>。如果你也对这些方向感兴趣，或者有任何想交流的问题，非常欢迎联系我：</p>
-<ul>
-<li>📧 <a href="mailto:&#x7a;&#x69;&#x79;&#x7a;&#x68;&#97;&#111;&#64;&#x69;&#x72;&#x2e;&#x68;&#x69;&#x74;&#x2e;&#101;&#x64;&#x75;&#x2e;&#99;&#x6e;">&#x7a;&#x69;&#x79;&#x7a;&#x68;&#97;&#111;&#64;&#x69;&#x72;&#x2e;&#x68;&#x69;&#x74;&#x2e;&#101;&#x64;&#x75;&#x2e;&#99;&#x6e;</a></li>
-<li>📧 <a href="mailto:&#50;&#53;&#49;&#54;&#x34;&#x37;&#49;&#x34;&#x38;&#x30;&#x40;&#113;&#x71;&#x2e;&#99;&#x6f;&#x6d;">&#50;&#53;&#49;&#54;&#x34;&#x37;&#49;&#x34;&#x38;&#x30;&#x40;&#113;&#x71;&#x2e;&#99;&#x6f;&#x6d;</a></li>
-<li>🏠 个人主页：<a href="https://nice-zzy.github.io/">nice-zzy.github.io</a></li>
-</ul>
-<p>一起加油！✨</p>
-]]></content>
-      <categories>
-        <category>科研随笔</category>
-      </categories>
-      <tags>
-        <tag>科研经历</tag>
-        <tag>博士</tag>
-        <tag>SCIR</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>FinAlogy 复盘：让大模型学会&quot;以史为鉴&quot;的金融类比推理 📈</title>
-    <url>/blogs/posts/a1f0c002/</url>
-    <content><![CDATA[<blockquote>
-<p>📌 <strong>论文信息</strong>：<a href="https://dl.acm.org/doi/10.1145/3767308.3839028">FinAlogy: A Visual Analogy Retrieval System for Financial K-Line Analysis</a>，已被 <strong>ACM MM 2026</strong> 接收，我是共同第一作者。<br>这篇文章不讲太多公式，主要聊聊这个工作的动机、我负责的部分，以及做完之后的一些体会。</p>
-</blockquote>
-<h2 id="🤔-动机：大模型能”看懂”K-线吗？"><a href="#🤔-动机：大模型能”看懂”K-线吗？" class="headerlink" title="🤔 动机：大模型能”看懂”K 线吗？"></a>🤔 动机：大模型能”看懂”K 线吗？</h2><p>资深的交易员看到一张 K 线图，往往会下意识地说：”这个形态，和某年某月的那一段很像。”——这本质上是一种<strong>类比推理</strong>：从历史经验中找到相似的情境，再据此推断当下可能的走势和风险。</p>
-<p>而现有的大模型，在面对这种<strong>专业领域的长程推理</strong>时常常力不从心：它们要么泛泛而谈，要么缺乏可追溯的依据。我们想回答的问题是：</p>
-<blockquote>
-<p><strong>能不能给大模型配上一份可检索的”经验记忆”，让它像专家一样”以史为鉴”？</strong></p>
-</blockquote>
-<h2 id="🧩-整体思路"><a href="#🧩-整体思路" class="headerlink" title="🧩 整体思路"></a>🧩 整体思路</h2><p>FinAlogy 的核心链路可以概括为三步：</p>
-<ol>
-<li><strong>看懂形态</strong> 👀：训练一个对 K 线”形态”敏感的视觉编码器，把图像映射到一个能够度量形态相似性的向量空间；</li>
-<li><strong>检索历史</strong> 🔍：用历史行情构建一个向量数据库，作为模型可以随时查阅的”经验记忆”；</li>
-<li><strong>类比推理</strong> 🧠：把检索到的历史相似片段交给大模型，由它进行类比分析，并生成带有<strong>风险预警</strong>的分析报告。</li>
-</ol>
-<h2 id="🛠️-我负责的部分"><a href="#🛠️-我负责的部分" class="headerlink" title="🛠️ 我负责的部分"></a>🛠️ 我负责的部分</h2><p>作为共同一作，我主导了从<strong>视觉编码器训练</strong>、<strong>检索索引构建</strong>到 <strong>LLM-RAG 推理链路</strong>的全栈实现：</p>
-<ul>
-<li><strong>形态感知编码器</strong>：基于 CLIP-ViT-B&#x2F;32，结合 VICReg 自监督目标进行训练，让编码器更关注”形态”本身，而不是无关的视觉细节；</li>
-<li><strong>经验记忆库</strong>：在道琼斯 30 支成分股 2010–2021 年的历史数据上训练并构建可检索的向量数据库；</li>
-<li><strong>交互式系统</strong>：最终交付了一个可以实际使用的系统——用户上传 K 线图 → 系统检索历史类比 → 大模型生成带风险预警的分析报告。</li>
-</ul>
-<h2 id="💡-做完之后的几点体会"><a href="#💡-做完之后的几点体会" class="headerlink" title="💡 做完之后的几点体会"></a>💡 做完之后的几点体会</h2><p><strong>1. “检索什么”比”怎么生成”更重要。</strong><br>RAG 系统的上限，很大程度上取决于检索回来的东西是否真的”相关”。在金融场景里，”相关”指的是<strong>形态相似</strong>，而不是颜色、坐标轴这类表面特征。这也是我们花大力气去训练形态感知编码器的原因。</p>
-<p><strong>2. 端到端地把系统做出来，会逼你想清楚每一个细节。</strong><br>从数据清洗、模型训练、索引构建，到最后的交互界面，每一环都会暴露出前一环没考虑到的问题。全栈做一遍之后，我对”一个研究想法如何落地”有了非常具体的认识。</p>
-<p><strong>3. 可解释性是专业领域的刚需。</strong><br>在金融这种高风险场景里，”给出结论”远远不够，用户更关心”为什么”。类比推理的一个天然优势就是：<strong>每一个判断都能追溯到具体的历史案例</strong>。</p>
-<h2 id="🔭-延伸思考"><a href="#🔭-延伸思考" class="headerlink" title="🔭 延伸思考"></a>🔭 延伸思考</h2><p>FinAlogy 让我开始思考一个更一般的问题：<strong>如何让大模型在专业领域进行可靠的长程推理？</strong> 这个问题在科学发现中同样存在——这也是我后来把研究重心转向<strong>科学推理</strong>和 <strong>AI4Science</strong> 的原因之一。</p>
-<hr>
-<p>如果你对这个工作感兴趣，欢迎邮件交流 📧 <a href="mailto:&#x7a;&#105;&#x79;&#122;&#x68;&#x61;&#x6f;&#64;&#x69;&#114;&#x2e;&#104;&#105;&#x74;&#46;&#101;&#x64;&#x75;&#46;&#x63;&#110;">&#x7a;&#105;&#x79;&#122;&#x68;&#x61;&#x6f;&#64;&#x69;&#114;&#x2e;&#104;&#105;&#x74;&#46;&#101;&#x64;&#x75;&#46;&#x63;&#110;</a></p>
-]]></content>
-      <categories>
-        <category>科研项目</category>
-      </categories>
-      <tags>
-        <tag>多模态</tag>
-        <tag>类比推理</tag>
-        <tag>RAG</tag>
-        <tag>ACM MM</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>为什么我想做 AI4Science、科学推理与强化学习环境 🔭</title>
     <url>/blogs/posts/a1f0c008/</url>
     <content><![CDATA[<blockquote>
@@ -596,7 +397,7 @@
 </blockquote>
 <p>🎮 环境是”训练场”，🧠 推理是”核心能力”，🔬 科学发现是”最终目标”。</p>
 <h2 id="🌱-写在最后"><a href="#🌱-写在最后" class="headerlink" title="🌱 写在最后"></a>🌱 写在最后</h2><p>这些想法目前还很初步，也一定会在接下来的博士生涯中不断被修正和丰富。如果你也在思考类似的问题，<strong>非常非常欢迎来找我聊聊</strong>！☕</p>
-<p>📧 <a href="mailto:&#x7a;&#x69;&#x79;&#122;&#x68;&#x61;&#x6f;&#64;&#x69;&#x72;&#46;&#x68;&#x69;&#116;&#x2e;&#x65;&#x64;&#x75;&#x2e;&#99;&#110;">&#x7a;&#x69;&#x79;&#122;&#x68;&#x61;&#x6f;&#64;&#x69;&#x72;&#46;&#x68;&#x69;&#116;&#x2e;&#x65;&#x64;&#x75;&#x2e;&#99;&#110;</a> ｜ 🏠 <a href="https://nice-zzy.github.io/">nice-zzy.github.io</a></p>
+<p>📧 <a href="mailto:&#x7a;&#x69;&#121;&#122;&#x68;&#97;&#x6f;&#64;&#x69;&#114;&#x2e;&#x68;&#x69;&#x74;&#x2e;&#x65;&#100;&#x75;&#x2e;&#99;&#x6e;">&#x7a;&#x69;&#121;&#122;&#x68;&#97;&#x6f;&#64;&#x69;&#114;&#x2e;&#x68;&#x69;&#x74;&#x2e;&#x65;&#100;&#x75;&#x2e;&#99;&#x6e;</a> ｜ 🏠 <a href="https://nice-zzy.github.io/">nice-zzy.github.io</a></p>
 ]]></content>
       <categories>
         <category>科研随笔</category>
@@ -606,6 +407,49 @@
         <tag>科学推理</tag>
         <tag>强化学习</tag>
         <tag>研究方向</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>从威海到 SCIR：我的科研之路与博士新起点 🌱</title>
+    <url>/blogs/posts/a1f0c001/</url>
+    <content><![CDATA[<blockquote>
+<p>写在前面：这是我博客的”置顶帖”，记录一下自己是怎么一步步走上科研这条路的，也算是给未来的自己留一份存档。🙂</p>
+</blockquote>
+<h2 id="🌊-起点：哈工大（威海）"><a href="#🌊-起点：哈工大（威海）" class="headerlink" title="🌊 起点：哈工大（威海）"></a>🌊 起点：哈工大（威海）</h2><p>2023 年秋天，我来到哈尔滨工业大学（威海），成为计算机科学与技术专业的一名本科生。刚入学的时候，我对”科研”两个字几乎没有概念，只知道自己喜欢解决问题、喜欢把想法变成能跑起来的东西。</p>
+<p>大一这一年，我更多是在打基础：数学建模、编程语言、各类竞赛……也是在这段时间，我第一次接触到了机器学习和大模型——这个博客里最早的几篇笔记（吴恩达机器学习、Datawhale 大模型夏令营打卡）就是那时留下的痕迹。</p>
+<h2 id="🔬-第一次真正”进组”"><a href="#🔬-第一次真正”进组”" class="headerlink" title="🔬 第一次真正”进组”"></a>🔬 第一次真正”进组”</h2><p>2024 年 12 月，我加入了隋典伯老师的 NLP 课题组，开始做 <strong>LLM Agent</strong> 方向的研究。这是我科研生涯真正的起点。</p>
+<p>在组里的两年里，我参与了四项研究工作，方向各不相同，但都围绕着同一个问题：<strong>大模型能不能在复杂的专业场景中，进行可靠的长程推理与决策？</strong></p>
+<ul>
+<li>📈 <strong>FinAlogy</strong>：让大模型像资深分析师一样，通过”以史为鉴”的类比推理分析 K 线形态（ACM MM 2026，共同一作）</li>
+<li>🖼️ <strong>PSBench</strong>：为 Photoshop 这类专业软件构建 GUI Agent 长程评测基准（ICML 2026）</li>
+<li>📐 <strong>Proactive Text-to-CAD</strong>：让 CAD 生成 Agent 学会在需求模糊时主动提问</li>
+<li>📝 <strong>EchoReview</strong>：从论文的引用语境中挖掘学术社区的”隐式审稿意见”</li>
+</ul>
+<p>每一个项目我都单独写了一篇复盘，欢迎翻阅 👉 <a href="/blogs/categories/%E7%A7%91%E7%A0%94%E9%A1%B9%E7%9B%AE/">科研项目分类</a>。</p>
+<h2 id="🏆-科研之外"><a href="#🏆-科研之外" class="headerlink" title="🏆 科研之外"></a>🏆 科研之外</h2><p>科研之外，我也很珍惜那些和团队一起”打仗”的经历：作为副队长带队参加挑战杯”人工智能+”专项赛，做了一个多模态中医辅助诊疗平台，最终拿到了<strong>国家级一等奖</strong>；担任书院学生会科创部部长，从 0 到 1 搭建了”星光”系列科创活动……这些经历让我明白，<strong>好的研究从来不是一个人的事</strong>。</p>
+<h2 id="🎓-新的起点：SCIR-×-上海-AI-Lab"><a href="#🎓-新的起点：SCIR-×-上海-AI-Lab" class="headerlink" title="🎓 新的起点：SCIR × 上海 AI Lab"></a>🎓 新的起点：SCIR × 上海 AI Lab</h2><p>现在，我即将以 <strong>2027 级博士研究生</strong>的身份，加入<strong>哈尔滨工业大学与上海人工智能实验室的联合培养项目</strong>，师从<strong>车万翔</strong>教授和<strong>桂韬</strong>研究员，并且已经提前进入了 <a href="https://hit-scir-la.github.io/">HIT-SCIR 语言智能体组</a>。</p>
+<p>接下来，我会主要关注三个方向：</p>
+<ol>
+<li>🔬 <strong>AI for Science</strong>：让大模型真正参与到科学发现中去</li>
+<li>🧠 <strong>科学推理</strong>：长程、可验证、可信赖的专业推理</li>
+<li>🎮 <strong>强化学习环境构建</strong>：为智能体搭建可交互、可验证的”训练场”</li>
+</ol>
+<p>为什么选择这些方向？我专门写了一篇文章聊这件事 👉 <a href="/blogs/posts/a1f0c008/">为什么我想做 AI4Science 与强化学习环境</a>。</p>
+<h2 id="💌-写在最后"><a href="#💌-写在最后" class="headerlink" title="💌 写在最后"></a>💌 写在最后</h2><p>这个博客会持续记录我的<strong>论文解读、项目复盘、学习笔记和科研感悟</strong>。如果你也对这些方向感兴趣，或者有任何想交流的问题，非常欢迎联系我：</p>
+<ul>
+<li>📧 <a href="mailto:&#x7a;&#x69;&#x79;&#x7a;&#104;&#97;&#111;&#64;&#x69;&#x72;&#46;&#x68;&#x69;&#116;&#46;&#101;&#x64;&#117;&#x2e;&#99;&#110;">&#x7a;&#x69;&#x79;&#x7a;&#104;&#97;&#111;&#64;&#x69;&#x72;&#46;&#x68;&#x69;&#116;&#46;&#101;&#x64;&#117;&#x2e;&#99;&#110;</a></li>
+<li>📧 <a href="mailto:&#50;&#53;&#49;&#x36;&#x34;&#55;&#x31;&#52;&#56;&#x30;&#x40;&#113;&#x71;&#46;&#x63;&#111;&#x6d;">&#50;&#53;&#49;&#x36;&#x34;&#55;&#x31;&#52;&#56;&#x30;&#x40;&#113;&#x71;&#46;&#x63;&#111;&#x6d;</a></li>
+<li>🏠 个人主页：<a href="https://nice-zzy.github.io/">nice-zzy.github.io</a></li>
+</ul>
+<p>一起加油！✨</p>
+]]></content>
+      <categories>
+        <category>科研随笔</category>
+      </categories>
+      <tags>
+        <tag>科研经历</tag>
+        <tag>博士</tag>
+        <tag>SCIR</tag>
       </tags>
   </entry>
   <entry>
@@ -632,15 +476,15 @@
 <p><strong>3. 答辩是另一种”科研表达”。</strong><br>如何在有限时间内，让评委理解我们做了什么、为什么有价值——这个过程极大地锻炼了我<strong>讲清楚一件事</strong>的能力，后来写论文时也受益匪浅。</p>
 <h2 id="💡-一点感悟"><a href="#💡-一点感悟" class="headerlink" title="💡 一点感悟"></a>💡 一点感悟</h2><p>这个项目让我第一次体会到 <strong>AI 与具体学科深度结合</strong>的魅力：真正有价值的 AI 应用，一定是<strong>懂领域</strong>的。这种”AI + X”的思路，后来也自然地延伸到了我对 <strong>AI for Science</strong> 的兴趣上。🔬</p>
 <hr>
-<p>感谢一起奋斗的队友们！💪 欢迎交流 📧 <a href="mailto:&#122;&#105;&#121;&#x7a;&#x68;&#97;&#111;&#x40;&#105;&#114;&#46;&#x68;&#105;&#116;&#x2e;&#x65;&#100;&#117;&#x2e;&#x63;&#110;">&#122;&#105;&#121;&#x7a;&#x68;&#97;&#111;&#x40;&#105;&#114;&#46;&#x68;&#105;&#116;&#x2e;&#x65;&#100;&#117;&#x2e;&#x63;&#110;</a></p>
+<p>感谢一起奋斗的队友们！💪 欢迎交流 📧 <a href="mailto:&#x7a;&#x69;&#x79;&#122;&#x68;&#97;&#111;&#64;&#105;&#x72;&#46;&#x68;&#x69;&#x74;&#x2e;&#x65;&#x64;&#117;&#x2e;&#99;&#110;">&#x7a;&#x69;&#x79;&#122;&#x68;&#97;&#111;&#64;&#105;&#x72;&#46;&#x68;&#x69;&#x74;&#x2e;&#x65;&#x64;&#117;&#x2e;&#99;&#110;</a></p>
 ]]></content>
       <categories>
         <category>科研项目</category>
       </categories>
       <tags>
-        <tag>多模态</tag>
         <tag>挑战杯</tag>
         <tag>知识图谱</tag>
+        <tag>多模态</tag>
         <tag>中医</tag>
       </tags>
   </entry>
@@ -686,7 +530,7 @@
 <li><strong>保持好奇心</strong>：这是支撑我走下去最重要的东西。✨</li>
 </ul>
 <hr>
-<p>如果你也是正在起步的本科生科研er，欢迎找我交流！📧 <a href="mailto:&#122;&#105;&#121;&#122;&#104;&#x61;&#x6f;&#x40;&#105;&#114;&#46;&#x68;&#x69;&#116;&#46;&#101;&#100;&#x75;&#46;&#x63;&#110;">&#122;&#105;&#121;&#122;&#104;&#x61;&#x6f;&#x40;&#105;&#114;&#46;&#x68;&#x69;&#116;&#46;&#101;&#100;&#x75;&#46;&#x63;&#110;</a></p>
+<p>如果你也是正在起步的本科生科研er，欢迎找我交流！📧 <a href="mailto:&#x7a;&#105;&#121;&#122;&#104;&#97;&#x6f;&#64;&#105;&#x72;&#46;&#x68;&#x69;&#x74;&#x2e;&#x65;&#100;&#x75;&#46;&#99;&#110;">&#x7a;&#105;&#121;&#122;&#104;&#97;&#x6f;&#64;&#105;&#x72;&#46;&#x68;&#x69;&#x74;&#x2e;&#x65;&#100;&#x75;&#46;&#99;&#110;</a></p>
 ]]></content>
       <categories>
         <category>科研随笔</category>
@@ -695,6 +539,123 @@
         <tag>科研经验</tag>
         <tag>本科生科研</tag>
         <tag>学习方法</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>STM32 学习笔记：TIM 定时器</title>
+    <url>/blogs/posts/7a1c3e52/</url>
+    <content><![CDATA[<h1 id="TIM（Timer）定时器"><a href="#TIM（Timer）定时器" class="headerlink" title="TIM（Timer）定时器"></a>TIM（Timer）定时器</h1><p><img src="https://img-blog.csdnimg.cn/e6c242361263453ba8691f1292842f03.png" alt="在这里插入图片描述"></p>
+<p>为什么在72MHz计数时钟下可以实现最大59.65s的定时?<br>72M&#x2F;65536&#x2F;65536，得到的是中断频率，然后取倒数，就是59.65秒多，大家可以自己算一下。<br>详细解释：在定时器中,预分频器和计数器都是16位的,所以它们的最大值是65535,而不是65536。</p>
+<p>预分频器的最大值决定了计数时钟的频率,而计数器的最大值决定了定时器的最大计数周期。因此,如果预分频器和计数器的最大值都设置为65535,那么定时器的最大时间就是72MHz&#x2F;65536&#x2F;65536，得到的是中断频率，倒数就是中断时间。【最大值是65536，但计数是从0~65535】<br><img src="https://img-blog.csdnimg.cn/0c44cedb211b40ef85e0be30d0e321c0.png" alt="定时器类型"></p>
+<h2 id="1-1-基本定时器（TIM6和TIM7）"><a href="#1-1-基本定时器（TIM6和TIM7）" class="headerlink" title="1.1 基本定时器（TIM6和TIM7）"></a>1.1 基本定时器（TIM6和TIM7）</h2><p><img src="https://img-blog.csdnimg.cn/4d5def101ec94a80b471cbe15a858aaf.png" alt="基本定时器"></p>
+<h3 id="1-1-1-时基单元"><a href="#1-1-1-时基单元" class="headerlink" title="1.1_1_ 时基单元"></a>1.1_1_ 时基单元</h3><p><img src="https://img-blog.csdnimg.cn/d992b082b9cb400f94fc7760e84d1d68.png" alt="在这里插入图片描述"></p>
+<p>这个可编程定时器的主要部分是一个带有自动重装载的16位累加计数器,计数器的时钟通过一个预分频器得到。<br>软件可以读写计数器、自动重装载寄存器和预分频寄存器,即使计数器运行时也可以操作。时基单元包含：</p>
+<ul>
+<li><p>预分频寄存器(TIMx_PSC)</p>
+<p>预分频器</p>
+<p>预分频可以以系数介于1至65536之间的任意数值对计数器时钟分频,就是对输入的基淮频率提前进行一个分频的操作。它是通过一个16位寄存器(TIMx-PSC)的计数实现分频。因为TIMx-PSC控制寄存器具有缓冲,可以在运行过程中改变它的数值,新的预分频数值将在下一个更新事件时起作用。</p>
+<p><strong>假设这个寄存器写0，就是不分频，或者说是1分频，这时候输出频率&#x3D;输入频率&#x3D;72MHz；如果预分频器写1，那就是2分频，输出频率&#x3D;输入频率&#x2F;2&#x3D;36MHz,所以预分频器的值和实际的分频系数相差了1，即实际分频系数&#x3D;预分频器的值+1。</strong></p>
+</li>
+</ul>
+<p><img src="https://img-blog.csdnimg.cn/1ca319768b75449c88f39d92f7df8713.png" alt="在这里插入图片描述"></p>
+<p>注意：实际的设置计数器使能信号CNT_EN相对于CEN滞后一个时钟周期。</p>
+<ul>
+<li><p>计数器寄存器(TIMx_CNT)</p>
+<p>计数器由预分频输出CK_CNT驱动，设置TIMx_CR1寄存器中的计数器使能位(CEN)使能计数器计数。这个计数器可以对预分频后的计数时钟进行计数,计数时钟每来一个上升滑，计数器的值就加1,由于这个计数器也是16位的，所以里面的值可以从0一直加到65535，如果再加的话，计数器就会回到0重新开始。所以计数器的值在计时过程中会不断地自增运行，当自增运行到目标值时，产生中断，那就完成了定时的任务，所以现在还需要一个存储目标值的寄存器，那就是自动重装寄存器了。</p>
+</li>
+</ul>
+<p><strong>时序图讲解</strong></p>
+<p>自动重裝载寄存器(TIMx_ARR)<br>自动重装载寄存器是预加载的,每次读写自动重装载寄存器时,实际上是通过读写预加载寄存器实现。根据TIMx CR1寄存器中的自动重装载预加载使能位(ARPE),写入预加载寄存器的内容能够立即或在每次更新事件时,传送到它的影子寄存器。当TIMx CR1寄存器的UDIS位为’0’,则每当计数器达到溢出值时,硬件发出更新事件;软件也可以产生更新事件;关于更新事件的产生，随后会有详细的介绍。</p>
+]]></content>
+      <categories>
+        <category>学习笔记</category>
+      </categories>
+      <tags>
+        <tag>STM32</tag>
+        <tag>嵌入式</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>PSBench：为专业软件 GUI Agent 设计长程评测的思考 🖼️</title>
+    <url>/blogs/posts/a1f0c003/</url>
+    <content><![CDATA[<blockquote>
+<p>📌 <strong>论文信息</strong>：<a href="https://icml.cc/virtual/2026/poster/64381">PSBench: Editing Image via GUI Agents in Photoshop</a>，已被 <strong>ICML 2026</strong> 接收，我是第三作者。<br>这是我第一次深度参与一个 Benchmark 的构建，收获非常大，记录一下。</p>
+</blockquote>
+<h2 id="🤔-为什么需要-PSBench？"><a href="#🤔-为什么需要-PSBench？" class="headerlink" title="🤔 为什么需要 PSBench？"></a>🤔 为什么需要 PSBench？</h2><p>GUI Agent（能像人一样操作图形界面的智能体）是近几年非常火热的方向。但我们发现，现有的 GUI Agent 评测大多集中在<strong>短程、低复杂度</strong>的环境里：打开某个网页、点一个按钮、填一个表单……</p>
+<p>而真实世界中，大量有价值的工作发生在<strong>专业创作软件</strong>里——比如 Photoshop。在这类软件中完成一个任务，往往需要：</p>
+<ul>
+<li>🧭 <strong>长程规划</strong>：一个任务可能包含几十步操作；</li>
+<li>🎛️ <strong>复杂的界面状态</strong>：图层、蒙版、工具参数相互影响；</li>
+<li>🎯 <strong>难以评判的结果</strong>：做”对”了没有，往往不能简单地靠截图比对来判断。</li>
+</ul>
+<p>于是，我们构建了 <strong>PSBench——首个 Photoshop GUI Agent 专用的长程评测基准</strong>。</p>
+<h2 id="📦-PSBench-包含什么？"><a href="#📦-PSBench-包含什么？" class="headerlink" title="📦 PSBench 包含什么？"></a>📦 PSBench 包含什么？</h2><ul>
+<li><strong>600 条人工标注任务</strong>，覆盖 Photoshop 中多种典型的创作与编辑场景；</li>
+<li><strong>300+ 细粒度执行评估函数</strong>，用于自动化地检查 Agent 是否真的完成了任务；</li>
+<li>一套配套的<strong>自动化评测流水线</strong>与 <strong>NDEC 评测指标</strong>。</li>
+</ul>
+<h2 id="🛠️-我做了什么？"><a href="#🛠️-我做了什么？" class="headerlink" title="🛠️ 我做了什么？"></a>🛠️ 我做了什么？</h2><p>我主要负责”<strong>怎么评</strong>“这件事：</p>
+<ol>
+<li><strong>设计 300+ 细粒度评估函数</strong>：针对不同类型的任务，判断最终文件状态是否满足要求，而不是只看最后一张截图；</li>
+<li><strong>自动化评测流水线</strong>：让评测能够批量、可复现地运行；</li>
+<li><strong>参与 NDEC 指标设计</strong>：在”完全成功&#x2F;完全失败”的二元判断之外，更细致地刻画 Agent 在长程任务中的表现；</li>
+<li><strong>数据质控</strong>：负责 150+ 条标注数据的质量检查。</li>
+</ol>
+<h2 id="💡-几点体会"><a href="#💡-几点体会" class="headerlink" title="💡 几点体会"></a>💡 几点体会</h2><p><strong>1. 好的评测，本身就是一种研究贡献。</strong><br>以前我总觉得”做方法”才是研究的核心。参与 PSBench 之后我才意识到：**一个好的 Benchmark 定义了一个领域”往哪里走”**。你怎么评，决定了大家怎么优化。</p>
+<p><strong>2. 评估函数要”细”，但更要”对”。</strong><br>写评估函数时最容易犯的错误，是检查了一些<strong>容易检查</strong>但<strong>并不本质</strong>的东西。每写一个评估函数，我都会反复问自己：如果一个 Agent 通过了这个检查，它是真的完成了任务吗？</p>
+<p><strong>3. 数据质量没有捷径。</strong><br>150+ 条数据的质控工作看起来很”琐碎”，但它直接决定了 Benchmark 的可信度。这段经历让我对”数据”这件事始终保持敬畏。</p>
+<h2 id="🔭-和我现在方向的联系"><a href="#🔭-和我现在方向的联系" class="headerlink" title="🔭 和我现在方向的联系"></a>🔭 和我现在方向的联系</h2><p>PSBench 中”<strong>可执行、可验证的评估函数</strong>“这个思路，和我现在关注的<strong>强化学习环境构建</strong>一脉相承：一个好的 RL 环境，核心之一就是<strong>可靠的奖励信号</strong>——而这和”好的评估函数”本质上是同一个问题。🎮</p>
+<hr>
+<p>欢迎交流 📧 <a href="mailto:&#x7a;&#x69;&#x79;&#x7a;&#x68;&#97;&#x6f;&#x40;&#105;&#x72;&#x2e;&#x68;&#x69;&#x74;&#x2e;&#101;&#x64;&#x75;&#x2e;&#x63;&#x6e;">&#x7a;&#x69;&#x79;&#x7a;&#x68;&#97;&#x6f;&#x40;&#105;&#x72;&#x2e;&#x68;&#x69;&#x74;&#x2e;&#101;&#x64;&#x75;&#x2e;&#x63;&#x6e;</a></p>
+]]></content>
+      <categories>
+        <category>科研项目</category>
+      </categories>
+      <tags>
+        <tag>GUI Agent</tag>
+        <tag>Benchmark</tag>
+        <tag>评测</tag>
+        <tag>ICML</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>FinAlogy 复盘：让大模型学会&quot;以史为鉴&quot;的金融类比推理 📈</title>
+    <url>/blogs/posts/a1f0c002/</url>
+    <content><![CDATA[<blockquote>
+<p>📌 <strong>论文信息</strong>：<a href="https://dl.acm.org/doi/10.1145/3767308.3839028">FinAlogy: A Visual Analogy Retrieval System for Financial K-Line Analysis</a>，已被 <strong>ACM MM 2026</strong> 接收，我是共同第一作者。<br>这篇文章不讲太多公式，主要聊聊这个工作的动机、我负责的部分，以及做完之后的一些体会。</p>
+</blockquote>
+<h2 id="🤔-动机：大模型能”看懂”K-线吗？"><a href="#🤔-动机：大模型能”看懂”K-线吗？" class="headerlink" title="🤔 动机：大模型能”看懂”K 线吗？"></a>🤔 动机：大模型能”看懂”K 线吗？</h2><p>资深的交易员看到一张 K 线图，往往会下意识地说：”这个形态，和某年某月的那一段很像。”——这本质上是一种<strong>类比推理</strong>：从历史经验中找到相似的情境，再据此推断当下可能的走势和风险。</p>
+<p>而现有的大模型，在面对这种<strong>专业领域的长程推理</strong>时常常力不从心：它们要么泛泛而谈，要么缺乏可追溯的依据。我们想回答的问题是：</p>
+<blockquote>
+<p><strong>能不能给大模型配上一份可检索的”经验记忆”，让它像专家一样”以史为鉴”？</strong></p>
+</blockquote>
+<h2 id="🧩-整体思路"><a href="#🧩-整体思路" class="headerlink" title="🧩 整体思路"></a>🧩 整体思路</h2><p>FinAlogy 的核心链路可以概括为三步：</p>
+<ol>
+<li><strong>看懂形态</strong> 👀：训练一个对 K 线”形态”敏感的视觉编码器，把图像映射到一个能够度量形态相似性的向量空间；</li>
+<li><strong>检索历史</strong> 🔍：用历史行情构建一个向量数据库，作为模型可以随时查阅的”经验记忆”；</li>
+<li><strong>类比推理</strong> 🧠：把检索到的历史相似片段交给大模型，由它进行类比分析，并生成带有<strong>风险预警</strong>的分析报告。</li>
+</ol>
+<h2 id="🛠️-我负责的部分"><a href="#🛠️-我负责的部分" class="headerlink" title="🛠️ 我负责的部分"></a>🛠️ 我负责的部分</h2><p>作为共同一作，我主导了从<strong>视觉编码器训练</strong>、<strong>检索索引构建</strong>到 <strong>LLM-RAG 推理链路</strong>的全栈实现：</p>
+<ul>
+<li><strong>形态感知编码器</strong>：基于 CLIP-ViT-B&#x2F;32，结合 VICReg 自监督目标进行训练，让编码器更关注”形态”本身，而不是无关的视觉细节；</li>
+<li><strong>经验记忆库</strong>：在道琼斯 30 支成分股 2010–2021 年的历史数据上训练并构建可检索的向量数据库；</li>
+<li><strong>交互式系统</strong>：最终交付了一个可以实际使用的系统——用户上传 K 线图 → 系统检索历史类比 → 大模型生成带风险预警的分析报告。</li>
+</ul>
+<h2 id="💡-做完之后的几点体会"><a href="#💡-做完之后的几点体会" class="headerlink" title="💡 做完之后的几点体会"></a>💡 做完之后的几点体会</h2><p><strong>1. “检索什么”比”怎么生成”更重要。</strong><br>RAG 系统的上限，很大程度上取决于检索回来的东西是否真的”相关”。在金融场景里，”相关”指的是<strong>形态相似</strong>，而不是颜色、坐标轴这类表面特征。这也是我们花大力气去训练形态感知编码器的原因。</p>
+<p><strong>2. 端到端地把系统做出来，会逼你想清楚每一个细节。</strong><br>从数据清洗、模型训练、索引构建，到最后的交互界面，每一环都会暴露出前一环没考虑到的问题。全栈做一遍之后，我对”一个研究想法如何落地”有了非常具体的认识。</p>
+<p><strong>3. 可解释性是专业领域的刚需。</strong><br>在金融这种高风险场景里，”给出结论”远远不够，用户更关心”为什么”。类比推理的一个天然优势就是：<strong>每一个判断都能追溯到具体的历史案例</strong>。</p>
+<h2 id="🔭-延伸思考"><a href="#🔭-延伸思考" class="headerlink" title="🔭 延伸思考"></a>🔭 延伸思考</h2><p>FinAlogy 让我开始思考一个更一般的问题：<strong>如何让大模型在专业领域进行可靠的长程推理？</strong> 这个问题在科学发现中同样存在——这也是我后来把研究重心转向<strong>科学推理</strong>和 <strong>AI4Science</strong> 的原因之一。</p>
+<hr>
+<p>如果你对这个工作感兴趣，欢迎邮件交流 📧 <a href="mailto:&#x7a;&#105;&#x79;&#122;&#104;&#97;&#111;&#x40;&#x69;&#114;&#46;&#x68;&#x69;&#116;&#46;&#x65;&#100;&#117;&#46;&#x63;&#x6e;">&#x7a;&#105;&#x79;&#122;&#104;&#97;&#111;&#x40;&#x69;&#114;&#46;&#x68;&#x69;&#116;&#46;&#x65;&#100;&#117;&#46;&#x63;&#x6e;</a></p>
+]]></content>
+      <categories>
+        <category>科研项目</category>
+      </categories>
+      <tags>
+        <tag>多模态</tag>
+        <tag>类比推理</tag>
+        <tag>RAG</tag>
+        <tag>ACM MM</tag>
       </tags>
   </entry>
   <entry>
