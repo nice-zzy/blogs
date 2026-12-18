@@ -2,7 +2,7 @@
 <search>
   <entry>
     <title>AI大模型-1 baseline初体验</title>
-    <url>/posts/6ea94fe8/</url>
+    <url>/blogs/posts/6ea94fe8/</url>
     <content><![CDATA[<h1 id="大模型打卡第一天！——逻辑推理datawhale-AI夏令营"><a href="#大模型打卡第一天！——逻辑推理datawhale-AI夏令营" class="headerlink" title="大模型打卡第一天！——逻辑推理datawhale-AI夏令营"></a>大模型打卡第一天！——逻辑推理datawhale-AI夏令营</h1><p>1.体验一站式baseline</p>
 <p>2.了解逻辑推理（以下为逻辑推理的笔记及一些理解补充，另附相关知识深入学习的网址参考）</p>
 <p>[TOC]</p>
@@ -81,7 +81,7 @@
   </entry>
   <entry>
     <title>AI大模型-2Baseline精读</title>
-    <url>/posts/5dacfb0c/</url>
+    <url>/blogs/posts/5dacfb0c/</url>
     <content><![CDATA[<h1 id="AI大模型打卡2！——Datawhale夏令营"><a href="#AI大模型打卡2！——Datawhale夏令营" class="headerlink" title="AI大模型打卡2！——Datawhale夏令营"></a>AI大模型打卡2！——Datawhale夏令营</h1><p>引言：打卡2分为两部分，第一部分为LLM的一些理论知识，二是代码的解析。打卡2主要是对打卡1的进一步理解，重点在对baseline代码的精读分析上，笔者在原代码基础上补充了很多基础知识、语法，适合新手食用。</p>
 <h2 id="一、进一步理解LLM"><a href="#一、进一步理解LLM" class="headerlink" title="一、进一步理解LLM"></a>一、进一步理解LLM</h2><p>LLM，即Large Language Model（大型语言模型），是人工智能领域，特别是自然语言处理（NLP）中的一个重要概念。LLM是指那些具有大量参数、能够处理复杂语言任务的深度学习模型，这些模型通常基于transformer结构。</p>
 <h3 id="1-Transformer结构"><a href="#1-Transformer结构" class="headerlink" title="1.Transformer结构"></a>1.Transformer结构</h3><p>Transformer模型采用编码器-解码器（Encoder-Decoder）结构。其中，编码器负责将输入序列映射为连续表示，解码器则根据编码器的输出逐步生成输出序列。</p>
@@ -251,12 +251,12 @@
   </entry>
   <entry>
     <title>AI大模型-3Baseline优化加速</title>
-    <url>/posts/47240e3d/</url>
+    <url>/blogs/posts/47240e3d/</url>
     <content><![CDATA[]]></content>
   </entry>
   <entry>
     <title>Andrew ng——机器学习通识及代价函数</title>
-    <url>/posts/b2e49bf5/</url>
+    <url>/blogs/posts/b2e49bf5/</url>
     <content><![CDATA[<h1 id="吴恩达机器学习1"><a href="#吴恩达机器学习1" class="headerlink" title="吴恩达机器学习1"></a>吴恩达机器学习1</h1><h2 id="1-1-什么是机器学习"><a href="#1-1-什么是机器学习" class="headerlink" title="1.1 什么是机器学习"></a>1.1 什么是机器学习</h2><p>​	1.Field of study that gives computers the ability to learn without being explicitly programmed. (Arthur Samuel)<br>​	2.A computer program is said to learn from experience E with respect to some task T and some performance measure P, if its performance on T, as measured by P, improves with experience E. (Tom Mitchell)<br>无论哪种定义，通俗地讲就是计算机通过经验学习进行性能优化</p>
 <h2 id="1-2监督学习"><a href="#1-2监督学习" class="headerlink" title="1.2监督学习"></a>1.2监督学习</h2><p><strong>监督学习</strong>即给算法一个有标签集且包含正确答案的数据集，也就是说我们知道output、input以及二者之间的关系，我们期望找到二者之间的映射关系，从而对一个新的数据作出预测分析。可分为两类：</p>
 <p><strong>1.回归问题：</strong>即连续问题，通过线性拟合来分析数据</p>
@@ -264,54 +264,130 @@
 <h2 id="1-3无监督学习"><a href="#1-3无监督学习" class="headerlink" title="1.3无监督学习"></a>1.3无监督学习</h2><p><strong>无监督学习</strong>即给算法一个无标签集的数据集，让其自行处理分析。</p>
 <p><strong>聚类算法：</strong>将无标签的数据集分为不同的簇，是无监督学习的一种算法。</p>
 <h2 id="2-1模型表示"><a href="#2-1模型表示" class="headerlink" title="2.1模型表示"></a>2.1模型表示</h2><h3 id="2-1-1线性回归"><a href="#2-1-1线性回归" class="headerlink" title="2.1.1线性回归"></a>2.1.1线性回归</h3><p>​		这是房价预测的例子， 训练集如下：</p>
-<p><img src="/posts/b2e49bf5/542362-20181026195932622-1764193274.png" alt="训练集"></p>
+<p><img src="/blogs/blogs/posts/b2e49bf5/Andrew-ng%E2%80%94%E2%80%94%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/542362-20181026195932622-1764193274.png" alt="训练集"></p>
 <p>定义各个变量的含义如下：</p>
 <p>m 　　　  代表训练集中实例的数量<br>x 　　　　代表特征&#x2F;输入变量<br>y 　　　　代表目标变量&#x2F;输出变量<br>(x,y) 　　   代表训练集中的实例<br>(x(i),y(i))     代表第 i 个观察实例：其中x(i) 代表第i个输入变量, y(i)代表第i个目标变量<br>h 　　　　代表学习算法的解决方案或函数，也称为假设（hypothesis）</p>
 <h3 id="2-1-2单变量线性回归"><a href="#2-1-2单变量线性回归" class="headerlink" title="2.1.2单变量线性回归"></a>2.1.2单变量线性回归</h3><p>h 根据输入的 x 值来得出 y 值， y 值对应房子的价。因此， h 是一个从x 到 y 的函数映射。</p>
 <p><strong>单变量线性回归问题：</strong>只含有一个特征&#x2F;输入变量</p>
-<p><img src="/posts/b2e49bf5/542362-20181026195816561-1002060993.png" alt="单变量线性回归机理"></p>
+<p><img src="/blogs/blogs/posts/b2e49bf5/Andrew-ng%E2%80%94%E2%80%94%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/542362-20181026195816561-1002060993.png" alt="单变量线性回归机理"></p>
 <h2 id="2-2代价函数"><a href="#2-2代价函数" class="headerlink" title="2.2代价函数"></a>2.2代价函数</h2><p>​		线性回归算法优化的目标是：选取最有可能与数据相拟合的直线。数据与直线的误差，称为<strong>建模误差 modeling error</strong>。为了使建模误差最小，我们需要调整参数θ0 和 θ1，使得<strong>代价函数Cost function</strong> J(θ0, θ1)的值最小。</p>
 <h3 id="2-2-1单变量线性回归（Linear-regression-with-one-variable）"><a href="#2-2-1单变量线性回归（Linear-regression-with-one-variable）" class="headerlink" title="2.2.1单变量线性回归（Linear regression with one variable）"></a>2.2.1单变量线性回归（Linear regression with one variable）</h3><p><strong>假设函数Hypothesis Function：</strong></p>
-<img src="/posts/b2e49bf5/542362-20181026211231703-155247107.png" alt="假设函数" style="zoom: 50%;">
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181026211231703-155247107.png" alt="假设函数" style="zoom: 50%;">
 
 <p><strong>代价函数 Cost Function</strong>（<strong>平方误差代价函数 Squared error cost function</strong>）</p>
-<img src="/posts/b2e49bf5/542362-20181026203723114-307876824.png" alt="代价函数" style="zoom: 67%;">
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181026203723114-307876824.png" alt="代价函数" style="zoom: 67%;">
 
 <p>​		</p>
 <p>**优化目标 **  <strong>goal</strong></p>
-<p><img src="/posts/b2e49bf5/image-20240807103251677.png" alt="优化目标"></p>
+<p><img src="/blogs/blogs/posts/b2e49bf5/Andrew-ng%E2%80%94%E2%80%94%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/image-20240807103251677.png" alt="优化目标"></p>
 <h3 id="2-2-2多元线性回归（-Multivariate-Linear-Regression）"><a href="#2-2-2多元线性回归（-Multivariate-Linear-Regression）" class="headerlink" title="2.2.2多元线性回归（ Multivariate Linear Regression）"></a>2.2.2<strong>多元线性回归</strong>（ Multivariate Linear Regression）</h3><p>假设函数：</p>
-<img src="/posts/b2e49bf5/image-20240807103529358.png" alt="假设函数" style="zoom:80%;">
+<img src="/blogs/blogs/posts/b2e49bf5/image-20240807103529358.png" alt="假设函数" style="zoom:80%;">
 
 <p>代价函数：</p>
-<img src="/posts/b2e49bf5/image-20240807103900151.png" alt="代价函数" style="zoom:80%;">
+<img src="/blogs/blogs/posts/b2e49bf5/image-20240807103900151.png" alt="代价函数" style="zoom:80%;">
 
 <p><strong>优化目标</strong>：</p>
-<img src="/posts/b2e49bf5/image-20240807103934902.png" alt="优化目标" style="zoom:80%;">
+<img src="/blogs/blogs/posts/b2e49bf5/image-20240807103934902.png" alt="优化目标" style="zoom:80%;">
 
 <h2 id="2-3代价函数的直观理解Ⅰ"><a href="#2-3代价函数的直观理解Ⅰ" class="headerlink" title="2.3代价函数的直观理解Ⅰ"></a>2.3代价函数的直观理解Ⅰ</h2><p>取将 θ0 固定为 0时，代价函数简化为只关于 θ1 的函数：</p>
-<img src="/posts/b2e49bf5/542362-20181027063556775-1380986435.png" alt="θ0=0" style="zoom:80%;">
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027063556775-1380986435.png" alt="θ0=0" style="zoom:80%;">
 
 <p>下面的例子里，三个数据点的坐标是（1,1）（2,2）（3,3）。当将 θ0固定为0，只变化 θ1时， 代价函数是一条二次曲线。</p>
 <p>　　当 θ1 分别取值1，0.5，0的时候，对应左边从上到下三条曲线。</p>
 <p>　　当 θ1 取1时，J(θ1) &#x3D; 0 , 此时 J(θ1) 最小，处于曲线最低点，是我们想要的结果。</p>
-<img src="/posts/b2e49bf5/542362-20181027063243260-431488824.png" alt="代价函数图像" style="zoom:80%;">
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027063243260-431488824.png" alt="代价函数图像" style="zoom:80%;">
 
 <h2 id="2-4代价函数的直观理解Ⅱ"><a href="#2-4代价函数的直观理解Ⅱ" class="headerlink" title="2.4代价函数的直观理解Ⅱ"></a>2.4代价函数的直观理解Ⅱ</h2><p> 当 θ0 和 θ1 都发生变化时，代价函数 J(θ0 , θ1) 在三维空间中图形如下：</p>
-<img src="/posts/b2e49bf5/542362-20181027065558275-1393263845.png" alt="θ0与θ1均不固定" style="zoom:80%;">
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027065558275-1393263845.png" alt="θ0与θ1均不固定" style="zoom:80%;">
 
 <p>​	因为三维图像看起来太复杂， 将它投射到二维平面。引入<strong>等高线contour plot</strong> 的概念，也叫contour figure。等高线上的点，对应的代价函数 J(θ0 , θ1) 取值相同。</p>
 <p> 　 下面两个图，右边红点对应的直线如左图，可以看出拟合的都不好。</p>
-<img src="/posts/b2e49bf5/542362-20181027065713598-2141464287.png" alt="拟合1" style="zoom: 50%;">
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027065713598-2141464287.png" alt="拟合1" style="zoom: 50%;">
 
-<img src="/posts/b2e49bf5/542362-20181027065723938-1342446833.png" alt="拟合2" style="zoom: 50%;">
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027065723938-1342446833.png" alt="拟合2" style="zoom: 50%;">
 
 <p>​	下图取值位于三维图形的最低点，在二维图形上位于等高线的中心。对应的假设函数 h(x) 直线如左图。虽然拟合数据有一些误差（蓝色竖线），但是已经很接近最小值了。</p>
-<img src="/posts/b2e49bf5/542362-20181027065851220-2060487712.png" alt="拟合3" style="zoom:67%;">
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027065851220-2060487712.png" alt="拟合3" style="zoom:67%;">
 
 
 
 <p>以上为机器学习通识及代价函数相关知识，下一节更新内容为代价函数优化算法。</p>
+]]></content>
+      <categories>
+        <category>机器学习</category>
+      </categories>
+      <tags>
+        <tag>吴恩达 -机器学习 -代价函数 -线性回归</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Andrew ng——代价函数优化算法</title>
+    <url>/blogs/posts/d98bdcbb/</url>
+    <content><![CDATA[<h1 id="吴恩达机器学习2"><a href="#吴恩达机器学习2" class="headerlink" title="吴恩达机器学习2"></a>吴恩达机器学习2</h1><h3 id="线性回归中的优化算法"><a href="#线性回归中的优化算法" class="headerlink" title="线性回归中的优化算法"></a>线性回归中的优化算法</h3><p>优化算法：达到优化目标的算法</p>
+<p>计算代价函数最小值的方法有 <strong>梯度下降法</strong>（Gradient Descent） 和 <strong>正规方程组法</strong>（Normal Equations ）</p>
+]]></content>
+      <categories>
+        <category>机器学习</category>
+      </categories>
+      <tags>
+        <tag>机器学习 -吴恩达 -代价函数优化算法</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Andrew ng——机器学习通识及代价函数</title>
+    <url>/blogs/posts/b2e49bf5/</url>
+    <content><![CDATA[<h1 id="吴恩达机器学习1"><a href="#吴恩达机器学习1" class="headerlink" title="吴恩达机器学习1"></a>吴恩达机器学习1</h1><h2 id="1-1-什么是机器学习"><a href="#1-1-什么是机器学习" class="headerlink" title="1.1 什么是机器学习"></a>1.1 什么是机器学习</h2><p>​	1.Field of study that gives computers the ability to learn without being explicitly programmed. (Arthur Samuel)<br>​	2.A computer program is said to learn from experience E with respect to some task T and some performance measure P, if its performance on T, as measured by P, improves with experience E. (Tom Mitchell)<br>无论哪种定义，通俗地讲就是计算机通过经验学习进行性能优化</p>
+<h2 id="1-2监督学习"><a href="#1-2监督学习" class="headerlink" title="1.2监督学习"></a>1.2监督学习</h2><p><strong>监督学习</strong>即给算法一个有标签集且包含正确答案的数据集，也就是说我们知道output、input以及二者之间的关系，我们期望找到二者之间的映射关系，从而对一个新的数据作出预测分析。可分为两类：</p>
+<p><strong>1.回归问题：</strong>即连续问题，通过线性拟合来分析数据</p>
+<p><strong>2.分类问题：</strong>即离散问题，通过某一标准来划分数据</p>
+<h2 id="1-3无监督学习"><a href="#1-3无监督学习" class="headerlink" title="1.3无监督学习"></a>1.3无监督学习</h2><p><strong>无监督学习</strong>即给算法一个无标签集的数据集，让其自行处理分析。</p>
+<p><strong>聚类算法：</strong>将无标签的数据集分为不同的簇，是无监督学习的一种算法。</p>
+<h2 id="2-1模型表示"><a href="#2-1模型表示" class="headerlink" title="2.1模型表示"></a>2.1模型表示</h2><h3 id="2-1-1线性回归"><a href="#2-1-1线性回归" class="headerlink" title="2.1.1线性回归"></a>2.1.1线性回归</h3><p>​		这是房价预测的例子， 训练集如下：</p>
+<p><img src="/blogs/blogs/posts/b2e49bf5/Andrew-ng%E2%80%94%E2%80%94%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/542362-20181026195932622-1764193274.png" alt="训练集"></p>
+<p>定义各个变量的含义如下：</p>
+<p>m 　　　  代表训练集中实例的数量<br>x 　　　　代表特征&#x2F;输入变量<br>y 　　　　代表目标变量&#x2F;输出变量<br>(x,y) 　　   代表训练集中的实例<br>(x(i),y(i))     代表第 i 个观察实例：其中x(i) 代表第i个输入变量, y(i)代表第i个目标变量<br>h 　　　　代表学习算法的解决方案或函数，也称为假设（hypothesis）</p>
+<h3 id="2-1-2单变量线性回归"><a href="#2-1-2单变量线性回归" class="headerlink" title="2.1.2单变量线性回归"></a>2.1.2单变量线性回归</h3><p>h 根据输入的 x 值来得出 y 值， y 值对应房子的价。因此， h 是一个从x 到 y 的函数映射。</p>
+<p><strong>单变量线性回归问题：</strong>只含有一个特征&#x2F;输入变量</p>
+<p><img src="/blogs/blogs/posts/b2e49bf5/Andrew-ng%E2%80%94%E2%80%94%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/542362-20181026195816561-1002060993.png" alt="单变量线性回归机理"></p>
+<h2 id="2-2代价函数"><a href="#2-2代价函数" class="headerlink" title="2.2代价函数"></a>2.2代价函数</h2><p>​		线性回归算法优化的目标是：选取最有可能与数据相拟合的直线。数据与直线的误差，称为<strong>建模误差 modeling error</strong>。为了使建模误差最小，我们需要调整参数θ0 和 θ1，使得<strong>代价函数Cost function</strong> J(θ0, θ1)的值最小。</p>
+<h3 id="2-2-1单变量线性回归（Linear-regression-with-one-variable）"><a href="#2-2-1单变量线性回归（Linear-regression-with-one-variable）" class="headerlink" title="2.2.1单变量线性回归（Linear regression with one variable）"></a>2.2.1单变量线性回归（Linear regression with one variable）</h3><p><strong>假设函数Hypothesis Function：</strong></p>
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181026211231703-155247107.png" alt="假设函数" style="zoom: 50%;">
+
+<p><strong>代价函数 Cost Function</strong>（<strong>平方误差代价函数 Squared error cost function</strong>）</p>
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181026203723114-307876824.png" alt="代价函数" style="zoom: 67%;">
+
+<p>​		</p>
+<p>**优化目标 **  <strong>goal</strong></p>
+<p><img src="/blogs/blogs/posts/b2e49bf5/Andrew-ng%E2%80%94%E2%80%94%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/image-20240807103251677.png" alt="优化目标"></p>
+<h3 id="2-2-2多元线性回归（-Multivariate-Linear-Regression）"><a href="#2-2-2多元线性回归（-Multivariate-Linear-Regression）" class="headerlink" title="2.2.2多元线性回归（ Multivariate Linear Regression）"></a>2.2.2<strong>多元线性回归</strong>（ Multivariate Linear Regression）</h3><p>假设函数：</p>
+<img src="/blogs/blogs/posts/b2e49bf5/image-20240807103529358.png" alt="假设函数" style="zoom:80%;">
+
+<p>代价函数：</p>
+<img src="/blogs/blogs/posts/b2e49bf5/image-20240807103900151.png" alt="代价函数" style="zoom:80%;">
+
+<p><strong>优化目标</strong>：</p>
+<img src="/blogs/blogs/posts/b2e49bf5/image-20240807103934902.png" alt="优化目标" style="zoom:80%;">
+
+<h2 id="2-3代价函数的直观理解Ⅰ"><a href="#2-3代价函数的直观理解Ⅰ" class="headerlink" title="2.3代价函数的直观理解Ⅰ"></a>2.3代价函数的直观理解Ⅰ</h2><p>取将 θ0 固定为 0时，代价函数简化为只关于 θ1 的函数：</p>
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027063556775-1380986435.png" alt="θ0=0" style="zoom:80%;">
+
+<p>下面的例子里，三个数据点的坐标是（1,1）（2,2）（3,3）。当将 θ0固定为0，只变化 θ1时， 代价函数是一条二次曲线。</p>
+<p>　　当 θ1 分别取值1，0.5，0的时候，对应左边从上到下三条曲线。</p>
+<p>　　当 θ1 取1时，J(θ1) &#x3D; 0 , 此时 J(θ1) 最小，处于曲线最低点，是我们想要的结果。</p>
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027063243260-431488824.png" alt="代价函数图像" style="zoom:80%;">
+
+<h2 id="2-4代价函数的直观理解Ⅱ"><a href="#2-4代价函数的直观理解Ⅱ" class="headerlink" title="2.4代价函数的直观理解Ⅱ"></a>2.4代价函数的直观理解Ⅱ</h2><p> 当 θ0 和 θ1 都发生变化时，代价函数 J(θ0 , θ1) 在三维空间中图形如下：</p>
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027065558275-1393263845.png" alt="θ0与θ1均不固定" style="zoom:80%;">
+
+<p>​	因为三维图像看起来太复杂， 将它投射到二维平面。引入<strong>等高线contour plot</strong> 的概念，也叫contour figure。等高线上的点，对应的代价函数 J(θ0 , θ1) 取值相同。</p>
+<p> 　 下面两个图，右边红点对应的直线如左图，可以看出拟合的都不好。</p>
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027065713598-2141464287.png" alt="拟合1" style="zoom: 50%;">
+
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027065723938-1342446833.png" alt="拟合2" style="zoom: 50%;">
+
+<p>​	下图取值位于三维图形的最低点，在二维图形上位于等高线的中心。对应的假设函数 h(x) 直线如左图。虽然拟合数据有一些误差（蓝色竖线），但是已经很接近最小值了。</p>
+<img src="/blogs/blogs/posts/b2e49bf5/542362-20181027065851220-2060487712.png" alt="拟合3" style="zoom:67%;">
+
 ]]></content>
       <tags>
         <tag>吴恩达 -机器学习 -代价函数 -线性回归</tag>
@@ -319,7 +395,7 @@
   </entry>
   <entry>
     <title>My first blog !</title>
-    <url>/posts/c86c5a61/</url>
+    <url>/blogs/posts/c86c5a61/</url>
     <content><![CDATA[<h1 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h1><p>在本篇文章里我将简单介绍我的个人博客搭建过程</p>
 ]]></content>
       <tags>
@@ -331,7 +407,7 @@
   </entry>
   <entry>
     <title></title>
-    <url>/posts/0/</url>
+    <url>/blogs/posts/0/</url>
     <content><![CDATA[<h1 id="TIM（Timer）定时器"><a href="#TIM（Timer）定时器" class="headerlink" title="TIM（Timer）定时器"></a>TIM（Timer）定时器</h1><p><img src="https://img-blog.csdnimg.cn/e6c242361263453ba8691f1292842f03.png" alt="在这里插入图片描述"></p>
 <p>为什么在72MHz计数时钟下可以实现最大59.65s的定时?<br>72M&#x2F;65536&#x2F;65536，得到的是中断频率，然后取倒数，就是59.65秒多，大家可以自己算一下。<br>详细解释：在定时器中,预分频器和计数器都是16位的,所以它们的最大值是65535,而不是65536。</p>
 <p>预分频器的最大值决定了计数时钟的频率,而计数器的最大值决定了定时器的最大计数周期。因此,如果预分频器和计数器的最大值都设置为65535,那么定时器的最大时间就是72MHz&#x2F;65536&#x2F;65536，得到的是中断频率，倒数就是中断时间。【最大值是65536，但计数是从0~65535】<br><img src="https://img-blog.csdnimg.cn/0c44cedb211b40ef85e0be30d0e321c0.png" alt="定时器类型"></p>
@@ -358,7 +434,7 @@
   </entry>
   <entry>
     <title>Hello World</title>
-    <url>/posts/4a17b156/</url>
+    <url>/blogs/posts/4a17b156/</url>
     <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
 <h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
 
@@ -372,6 +448,28 @@
 <h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
 
 <p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+]]></content>
+  </entry>
+  <entry>
+    <title>动手学深度学习1</title>
+    <url>/blogs/posts/c0064de3/</url>
+    <content><![CDATA[<p> 当任务在试图预测数值时，最常见的损失函数是<strong><em>平方误差</em>（squared error）</strong>，即预测值与实际值之差的平方。 当试图解决分类问题时，最常见的目标函数是<strong>最小化错误率</strong>，即预测与实际情况不符的样本比例。 有些目标函数（如平方误差）很容易被优化，有些目标（如错误率）由于不可微性或其他复杂性难以直接优化。</p>
+<p><em>*<em>训练数据集</em>（training dataset，或称为*训练集</em>（training set））**：为训练而收集的样本组成的数据集，训练数据集用于拟合模型参数，</p>
+<p><em>*<em>测试数据集</em>（test dataset，或称为*测试集</em>（test set））：**测试数据集用于评估拟合的模型， 然而，在训练数据上表现良好的模型，并不一定在“新数据集”上有同样的性能</p>
+<p><strong><em>过拟合</em>（overfitting）：</strong>当一个模型在训练集上表现良好，但不能推广到测试集时，这个模型被称为<em>过拟合</em>（overfitting）的</p>
+<p>监督学习：给定训练数据集与特征集即标签集，使用相关模型进行学习做出数据集与标签集相对应的预测。</p>
+<p>回归：最简单的监督学习任务之一，当标签取数值时，我们称之为<em>回归</em>问题，此时的目标是生成一个模型，使它的预测非常接近实际标签值。最小化“预测值和实际标签值的差异”， 大部分章节将关注平方误差损失函数的最小化。</p>
+<p>分类：回归是训练一个回归函数来输出一个数值； 分类是训练一个分类器来输出预测的类别。 与解决回归问题不同，分类问题的常见损失函数被称为<em>交叉熵</em>（cross-entropy）</p>
+<p>二项分类，多项分类，多标签分类（学习预测不相互排斥类别的问题）等等。</p>
+<p>分类可能变得比二项分类、多项分类复杂得多。 例如，有一些分类任务的变体可以用于寻找层次结构，层次结构假定在许多类之间存在某种关系。 因此，并不是所有的错误都是均等的。 人们宁愿错误地分入一个相关的类别，也不愿错误地分入一个遥远的类别，这通常被称为<em>层次分类</em>(hierarchical classification)。 早期的一个例子是<a href="https://en.wikipedia.org/wiki/Carl_Linnaeus">卡尔·林奈</a>，他对动物进行了层次分类。</p>
+<p> <strong>标记问题</strong>我们不仅仅希望输出一个类别或一个实值。 在信息检索领域，我们希望对一组项目进行排序。 以网络搜索为例，目标不是简单的“查询（query）-网页（page）”分类，而是在海量搜索结果中找到用户最需要的那部分。 搜索结果的排序也十分重要，学习算法需要输出有序的元素子集。 为集合中每个元素分配相应发的相关性分数，然后检索评级最高的元素。</p>
+<p> 推荐系统另一类与搜索和排名相关的问题是<em>推荐系统</em>（recommender system），它的目标是向特定用户进行“个性化”推荐。 总的来说，推荐系统会为“给定用户和物品”的匹配性打分，这个“分数”可能是估计的评级或购买的概率。 由此，对于任何给定的用户，推荐系统都可以检索得分最高的对象集，然后将其推荐给用户。</p>
+<p>序列学习：对过往信息进行记忆，序列学习需要摄取输入序列或预测输出序列，或两者兼而有之。 具体来说，输入和输出都是可变长度的序列，例如机器翻译和从语音中转录文本。</p>
+<p><strong>标记和解析</strong>输入和输出的数量基本上相同</p>
+<p><strong>自动语音识别</strong>输出比输入短得多</p>
+<p><strong>文本到语音</strong>输入是文本，输出是音频文件因此输入比输出短。</p>
+<p><strong>机器翻译</strong>颠倒输入和输出的顺序非常重要</p>
+<p><em>无监督学习</em>数据中不含有“目标”的机器学习问题</p>
 ]]></content>
   </entry>
 </search>
