@@ -319,7 +319,7 @@
     <title>EchoReview：从引用语境中&quot;听见&quot;学术社区的审稿声音 📝</title>
     <url>/blogs/posts/a1f0c005/</url>
     <content><![CDATA[<blockquote>
-<p>📌 <strong>论文信息</strong>：EchoReview，目前在投，我是第五作者。</p>
+<p>📌 <strong>论文信息</strong>：<a href="https://arxiv.org/abs/2602.00733">EchoReview: Learning Peer Review from the Echoes of Scientific Citations</a>，目前在投，我是第五作者。</p>
 </blockquote>
 <h2 id="🤔-同行评审数据的困境"><a href="#🤔-同行评审数据的困境" class="headerlink" title="🤔 同行评审数据的困境"></a>🤔 同行评审数据的困境</h2><p>训练”AI 审稿人”需要大量高质量的评审数据，但传统的同行评审数据存在两个明显的问题：</p>
 <ul>
@@ -342,7 +342,7 @@
 <p><strong>2. “隐式”信号需要被小心地”翻译”。</strong><br>引用中的评价通常是含蓄的、片段化的。如何把它们准确地转化为结构化的评审观点，而不过度解读，是一个需要非常细心的过程。</p>
 <p><strong>3. AI for Research 是 AI for Science 的重要一环。</strong><br>让 AI 帮助理解、评价科研成果，本身就是在加速科学发现。这个项目让我第一次真正接触到”用 AI 服务科研”这个方向，也坚定了我后来选择 AI4Science 的想法。🔬</p>
 <hr>
-<p>欢迎交流 📧 <a href="mailto:&#122;&#x69;&#121;&#122;&#104;&#x61;&#x6f;&#x40;&#105;&#114;&#x2e;&#x68;&#x69;&#116;&#46;&#101;&#100;&#x75;&#x2e;&#x63;&#x6e;">&#122;&#x69;&#121;&#122;&#104;&#x61;&#x6f;&#x40;&#105;&#114;&#x2e;&#x68;&#x69;&#116;&#46;&#101;&#100;&#x75;&#x2e;&#x63;&#x6e;</a></p>
+<p>欢迎交流 📧 <a href="mailto:&#x7a;&#x69;&#x79;&#x7a;&#104;&#97;&#111;&#64;&#105;&#114;&#x2e;&#x68;&#105;&#x74;&#x2e;&#101;&#100;&#117;&#x2e;&#x63;&#x6e;">&#x7a;&#x69;&#x79;&#x7a;&#104;&#97;&#111;&#64;&#105;&#114;&#x2e;&#x68;&#105;&#x74;&#x2e;&#101;&#100;&#117;&#x2e;&#x63;&#x6e;</a></p>
 ]]></content>
       <categories>
         <category>科研项目</category>
@@ -357,7 +357,7 @@
     <title>PSBench：为专业软件 GUI Agent 设计长程评测的思考 🖼️</title>
     <url>/blogs/posts/a1f0c003/</url>
     <content><![CDATA[<blockquote>
-<p>📌 <strong>论文信息</strong>：PSBench，已被 <strong>ICML 2026</strong> 接收，我是第三作者。<br>这是我第一次深度参与一个 Benchmark 的构建，收获非常大，记录一下。</p>
+<p>📌 <strong>论文信息</strong>：<a href="https://icml.cc/virtual/2026/poster/64381">PSBench: Editing Image via GUI Agents in Photoshop</a>，已被 <strong>ICML 2026</strong> 接收，我是第三作者。<br>这是我第一次深度参与一个 Benchmark 的构建，收获非常大，记录一下。</p>
 </blockquote>
 <h2 id="🤔-为什么需要-PSBench？"><a href="#🤔-为什么需要-PSBench？" class="headerlink" title="🤔 为什么需要 PSBench？"></a>🤔 为什么需要 PSBench？</h2><p>GUI Agent（能像人一样操作图形界面的智能体）是近几年非常火热的方向。但我们发现，现有的 GUI Agent 评测大多集中在<strong>短程、低复杂度</strong>的环境里：打开某个网页、点一个按钮、填一个表单……</p>
 <p>而真实世界中，大量有价值的工作发生在<strong>专业创作软件</strong>里——比如 Photoshop。在这类软件中完成一个任务，往往需要：</p>
@@ -384,7 +384,7 @@
 <p><strong>3. 数据质量没有捷径。</strong><br>150+ 条数据的质控工作看起来很”琐碎”，但它直接决定了 Benchmark 的可信度。这段经历让我对”数据”这件事始终保持敬畏。</p>
 <h2 id="🔭-和我现在方向的联系"><a href="#🔭-和我现在方向的联系" class="headerlink" title="🔭 和我现在方向的联系"></a>🔭 和我现在方向的联系</h2><p>PSBench 中”<strong>可执行、可验证的评估函数</strong>“这个思路，和我现在关注的<strong>强化学习环境构建</strong>一脉相承：一个好的 RL 环境，核心之一就是<strong>可靠的奖励信号</strong>——而这和”好的评估函数”本质上是同一个问题。🎮</p>
 <hr>
-<p>欢迎交流 📧 <a href="mailto:&#x7a;&#105;&#x79;&#122;&#104;&#97;&#x6f;&#64;&#105;&#x72;&#46;&#x68;&#x69;&#116;&#46;&#x65;&#x64;&#117;&#46;&#99;&#x6e;">&#x7a;&#105;&#x79;&#122;&#104;&#97;&#x6f;&#64;&#105;&#x72;&#46;&#x68;&#x69;&#116;&#46;&#x65;&#x64;&#117;&#46;&#99;&#x6e;</a></p>
+<p>欢迎交流 📧 <a href="mailto:&#122;&#x69;&#121;&#x7a;&#104;&#x61;&#x6f;&#64;&#105;&#x72;&#x2e;&#x68;&#105;&#x74;&#46;&#101;&#100;&#117;&#x2e;&#99;&#x6e;">&#122;&#x69;&#121;&#x7a;&#104;&#x61;&#x6f;&#64;&#105;&#x72;&#x2e;&#x68;&#105;&#x74;&#46;&#101;&#100;&#117;&#x2e;&#99;&#x6e;</a></p>
 ]]></content>
       <categories>
         <category>科研项目</category>
@@ -516,7 +516,7 @@
     <title>FinAlogy 复盘：让大模型学会&quot;以史为鉴&quot;的金融类比推理 📈</title>
     <url>/blogs/posts/a1f0c002/</url>
     <content><![CDATA[<blockquote>
-<p>📌 <strong>论文信息</strong>：FinAlogy，已被 <strong>ACM MM 2026</strong> 接收，我是共同第一作者。<br>这篇文章不讲太多公式，主要聊聊这个工作的动机、我负责的部分，以及做完之后的一些体会。</p>
+<p>📌 <strong>论文信息</strong>：<a href="https://dl.acm.org/doi/10.1145/3767308.3839028">FinAlogy: A Visual Analogy Retrieval System for Financial K-Line Analysis</a>，已被 <strong>ACM MM 2026</strong> 接收，我是共同第一作者。<br>这篇文章不讲太多公式，主要聊聊这个工作的动机、我负责的部分，以及做完之后的一些体会。</p>
 </blockquote>
 <h2 id="🤔-动机：大模型能”看懂”K-线吗？"><a href="#🤔-动机：大模型能”看懂”K-线吗？" class="headerlink" title="🤔 动机：大模型能”看懂”K 线吗？"></a>🤔 动机：大模型能”看懂”K 线吗？</h2><p>资深的交易员看到一张 K 线图，往往会下意识地说：”这个形态，和某年某月的那一段很像。”——这本质上是一种<strong>类比推理</strong>：从历史经验中找到相似的情境，再据此推断当下可能的走势和风险。</p>
 <p>而现有的大模型，在面对这种<strong>专业领域的长程推理</strong>时常常力不从心：它们要么泛泛而谈，要么缺乏可追溯的依据。我们想回答的问题是：</p>
@@ -540,7 +540,7 @@
 <p><strong>3. 可解释性是专业领域的刚需。</strong><br>在金融这种高风险场景里，”给出结论”远远不够，用户更关心”为什么”。类比推理的一个天然优势就是：<strong>每一个判断都能追溯到具体的历史案例</strong>。</p>
 <h2 id="🔭-延伸思考"><a href="#🔭-延伸思考" class="headerlink" title="🔭 延伸思考"></a>🔭 延伸思考</h2><p>FinAlogy 让我开始思考一个更一般的问题：<strong>如何让大模型在专业领域进行可靠的长程推理？</strong> 这个问题在科学发现中同样存在——这也是我后来把研究重心转向<strong>科学推理</strong>和 <strong>AI4Science</strong> 的原因之一。</p>
 <hr>
-<p>如果你对这个工作感兴趣，欢迎邮件交流 📧 <a href="mailto:&#122;&#x69;&#121;&#x7a;&#104;&#97;&#x6f;&#x40;&#x69;&#114;&#46;&#104;&#105;&#116;&#x2e;&#x65;&#x64;&#x75;&#x2e;&#x63;&#x6e;">&#122;&#x69;&#121;&#x7a;&#104;&#97;&#x6f;&#x40;&#x69;&#114;&#46;&#104;&#105;&#116;&#x2e;&#x65;&#x64;&#x75;&#x2e;&#x63;&#x6e;</a></p>
+<p>如果你对这个工作感兴趣，欢迎邮件交流 📧 <a href="mailto:&#x7a;&#105;&#x79;&#122;&#x68;&#x61;&#x6f;&#64;&#x69;&#114;&#x2e;&#104;&#105;&#x74;&#46;&#101;&#x64;&#x75;&#46;&#x63;&#110;">&#x7a;&#105;&#x79;&#122;&#x68;&#x61;&#x6f;&#64;&#x69;&#114;&#x2e;&#104;&#105;&#x74;&#46;&#101;&#x64;&#x75;&#46;&#x63;&#110;</a></p>
 ]]></content>
       <categories>
         <category>科研项目</category>
